@@ -7,7 +7,7 @@ We have made available a **Ubuntu** VM 💾
 - Download and install _either one_ of the following two virtualization software:
   - [**VirtualBox**](https://www.virtualbox.org) (free)
   - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html) (available with educational discount)
-- Download our **VM** from [**Figshare**](). FIXME :x:
+- Download our **VM** from [**Figshare**](). :x: FIXME
   - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., [_7zip_](http://www.7-zip.org/download.html).
 - Import the VM with either:
   - **VirtualBox**, during import process:
@@ -47,11 +47,11 @@ $ git config --global push.default upstream
 - Activate the MATLAB installation.
 You have to create a Mathwork account and require a trial license of Matlab/Simulink (visit this [**link**](https://it.mathworks.com/programs/trials/trial_request.html?prodcode=SL)).
 
-Once you obtained your trial licence, you can launch the installer already downloaded in the VM:
+Once you obtained your trial license, you can launch the installer already downloaded in the VM: :x: FIXME
 ```sh
 sudo ~/Downloads/matlab_R2106b_glnxa64/install
 ```
-and follow the instructions. More details can be found in our [**quick guide**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-prepare-your-system.md#matlabsimulink).
+and follow the instructions. More details can be found in our [**quick guide**](How-to-prepare-your-system#matlabsimulink).
 Open Matlab to check that the license has been correctly activated.
 
 ⚠️ Because of the need to activate Matlab on a person-basis, you have to finalize the installation of `codyco-superbuild` now. To do so, open the terminal, move to the `codyco-superbuild` build directory:
