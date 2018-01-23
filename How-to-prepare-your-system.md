@@ -49,6 +49,8 @@ $ sudo apt-get install libhdf5-serial-dev
 $ sudo apt-get install liblmdb-dev
 # snappy:
 $ sudo apt-get install libsnappy-dev
+# yaml python parser:
+$ sudo apt-get install python-yaml
 ```
 
 **Note** `ros-desktop` package should have installed also the Gazebo simulator. If this is not the case, please install also the following package
