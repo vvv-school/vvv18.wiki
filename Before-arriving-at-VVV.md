@@ -7,7 +7,7 @@ We have made available a **Ubuntu** VM 💾
 - Download and install _either one_ of the following two virtualization software:
   - [**VirtualBox**](https://www.virtualbox.org) (free)
   - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html) (available with educational discount)
-- Download our **VM** from [**Figshare**](https://figshare.com/s/c6e2c6e7a2d1e3206309).
+- Download our **VM** from [**Figshare**](). FIXME :x:
   - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., [_7zip_](http://www.7-zip.org/download.html).
 - Import the VM with either:
   - **VirtualBox**, during import process:
@@ -93,7 +93,7 @@ getting the outcome below :tada:
 ![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
 ## Problems?
-🤔 Should you experience any problem, don't hesitate to contact us by posting to our ✉️ [**mailing list**](mailto:vvv17@icub.iit.it) or even better to our 👋 [**Q&A** system](https://github.com/vvv-school/vvv17/issues/1).
+🤔 Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/vvv-school/vvv18/issues/1).
 
 ## Gear up
 In view of attending the school, there might be still some time you want to exploit to gear up, especially if you feel you can improve your pace at the school by taking some refresher training. Don't worry though, we're going to cover most of the following points together (some are considered prerequisites, e.g. Linux, C++):
