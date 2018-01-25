@@ -51,6 +51,8 @@ $ sudo apt-get install liblmdb-dev
 $ sudo apt-get install libsnappy-dev
 # yaml python parser:
 $ sudo apt-get install python-yaml
+# gnuplot for the deep learning lab
+$ sudo apt-get install gnuplot
 ```
 
 **Note** `ros-desktop` package should have installed also the Gazebo simulator. If this is not the case, please install also the following package
@@ -107,6 +109,7 @@ export ROS_MASTER_URI=http://localhost:11311
 
 # caffe configuration
 export Caffe_ROOT=${ROBOT_CODE}/caffe
+export Caffe_DIR=${Caffe_ROOT}/build/install
 
 # liblinear
 export LIBSVMLIN_DIR=${ROBOT_CODE}/himrep/liblinear-1.91
@@ -157,8 +160,6 @@ $ git clone https://github.com/robotology-playground/event-driven.git
 $ git clone https://www.github.com/BVLC/caffe.git
 $ cd caffe
 $ git checkout b2982c7eef65a1b94db6f22fb8bb7caa986e6f29
-$ cd ../
-$ git clone https://github.com/robotology/himrep.git
 ```
 
 ## Install the code
@@ -167,7 +168,7 @@ $ git clone https://github.com/robotology/himrep.git
 ```sh
 $ cd $ROBOT_CODE/yarp
 $ mkdir build && cd build
-$ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL -DCREATE_GUIS=ON -DCREATE_LIB_MATH=ON ../
+$ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL -DCREATE_GUIS=ON -DCREATE_LIB_MATH=ON -DCREATE_DEVICE_LIBRARY_MODULES=ON -DENABLE_yarpmod_opencv_grabber=ON ../
 $ make install
 ```
 
@@ -224,25 +225,6 @@ $ cd $ROBOT_CODE/event-driven
 $ mkdir build && cd build
 $ cmake -DV_10BITCODEC:BOOL=ON -DOpenCV_DIR=/usr/share/OpenCV ../
 $ make install
-```
-
-### Install himrep
-```sh
-$ cd $ROBOT_CODE/himrep
-$ cd liblinear-1.91
-$ cmake ./
-$ make
-$ cd ../
-$ mkdir build && cd build
-$ cmake ../
-$ make install
-
-# import and setup configuration file
-$ yarp-config context --import himrep imagenet_val_cutfc6.prototxt
-
-# Edit the imported file ~/.local/share/yarp/contexts/himrep/imagenet_val_cutfc6.prototxt
-# to modify the absolute path to the mean image and make it point to ${Caffe_ROOT}/data/ilsvrc12/imagenet_mean.binaryproto 
-# replacing ${Caffe_ROOT} with its actual value
 ```
 
 ## Download datasets
