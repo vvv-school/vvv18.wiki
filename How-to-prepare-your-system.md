@@ -124,7 +124,7 @@ $ roslaunch tiago_moveit_config demo.launch robot:=steel
 # launch the Gazebo version (CTRL+C to terminate)
 $ roslaunch tiago_gazebo tiago_gazebo.launch robot:=steel
 
-# in a new terminal run the following to see the list of topic name 
+# in a new terminal run the following to see the list of topic names
 $ cd ~/catkin_ws
 $ source devel/setup.bash
 $ rostopic list
