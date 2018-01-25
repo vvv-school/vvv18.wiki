@@ -23,7 +23,7 @@ $ sudo apt-get install icub-common
 $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/ros-latest.list'
 $ sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
 $ sudo apt-get update
-$ sudo apt-get install ros-kinetic-desktop-full
+$ sudo apt-get install ros-kinetic-desktop-full python-wstool
 $ sudo rosdep init
 $ rosdep update
 
@@ -86,6 +86,34 @@ and when prompted select the correct license you requested (e.g. *Self Serve R20
 ![Image of MathWorks login in installer](https://github.com/vvv-school/vvv17/blob/master/misc/instructions_matlab_install_license.png)
 
 Finalize the installation following the on-screen instructions and by adding the symlink in `/usr/local/bin`.
+
+## Install ROS packages for the TIAGo robot from sources
+```
+cd ~
+# create folder catkin workspace
+mkdir -p catkin_ws/src
+cd catkin_ws/src
+# we set up the workspace with a configuration file that lists all required packages
+wstool init
+wstool merge https://gist.githubusercontent.com/bmagyar/03d507e4adef2e2d92992029eba6815f/raw/5657cbf59b2d975e2fc4a9704e742131c838aa92/tiago-kinetic.rosinstall
+# download all packages in the workspace configuration
+wstool update
+cd ..
+# the following command parses all packages for their dependencies and tries to install them
+rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
+# now finally build the packages, -j2 force to only use 2 threads
+catkin_make -j2 
+# the workspace is ready to be used after we source-d it
+source devel/setup.bash
+# to verify the setup let's launch a MoveIt demo with TIAGo
+# the robot parameter "steel" refers to the version of TIAGo with the gripper
+roslaunch tiago_moveit_config demo.launch robot:=steel
+```
+
+In case something went wrong with `rosdep`, you can install the dependencies with the following command:
+```
+sudo apt-get install ros-kinetic-joint-state-controller ros-kinetic-controller-manager ros-kinetic-moveit-simple-controller-manager ros-kinetic-moveit-ros-move-group ros-kinetic-imu-sensor-controller  ros-kinetic-joy ros-kinetic-joy-teleop  ros-kinetic-twist-mux ros-kinetic-position-controllers ros-kinetic-moveit-ros-visualization  ros-kinetic-moveit-planners-ompl ros-kinetic-joint-trajectory-controller ros-kinetic-diff-drive-controller
+```
 
 ## Setup environment variables
 We assume that you have the following directories available in your home path:
