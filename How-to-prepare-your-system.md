@@ -95,7 +95,7 @@ $ cd ~
 $ mkdir -p catkin_ws/src
 $ cd catkin_ws/src
 
-# we set up the workspace with a configuration file that lists all required packages
+# set up the workspace with a configuration file listing all required packages
 $ wstool init
 $ wstool merge https://gist.githubusercontent.com/bmagyar/03d507e4adef2e2d92992029eba6815f/raw/fe6ce6454cc14f0e5db849923bb1273c206404a7/tiago-kinetic.rosinstall
 
@@ -103,38 +103,31 @@ $ wstool merge https://gist.githubusercontent.com/bmagyar/03d507e4adef2e2d929920
 $ wstool update
 $ cd ..
 
-# the following command parses all packages for their dependencies and tries to install them
+# parse all packages for their dependencies and install them
 $ rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
 
 # if this doesn't go well, read below!
-# now finally build the packages, -j2 force to only use 2 threads
+# build the packages
 $ catkin_make -j2
-
-# once the compilation succeeds, the workspace is ready to be used
 ```
 
 ### Verify the installation of TIAGo
 ```sh
 $ cd ~/catkin_ws
 
-# let's add the packages in this workspace to the ROS path by "sourcing" the workspace
+# add the packages in this workspace to the ROS path
 $ source devel/setup.bash
 
-# to verify the setup let's launch a MoveIt demo with TIAGo
-# the robot parameter "steel" refers to the version of TIAGo with the gripper
+# launch a MoveIt demo with TIAGo equipped with the gripper (CTRL+C to terminate)
 $ roslaunch tiago_moveit_config demo.launch robot:=steel
 
-# now RViz should open up showing TIAGo and a demo of moveit
-# you can CTRL+C this now, let's try if the Gazebo version is ok too:
+# launch the Gazebo version (CTRL+C to terminate)
 $ roslaunch tiago_gazebo tiago_gazebo.launch robot:=steel
 
-# you should see Gazebo pop up now. In a new terminal run
+# in a new terminal run the following to see the list of topic name 
 $ cd ~/catkin_ws
 $ source devel/setup.bash
 $ rostopic list
-
-# you should see several pages worth of topic names
-# CTRL+C both terminals when you are done
 ```
 
 In case `rosdep` gives `dpkg-query` errors, you can install the dependencies with the following command:
