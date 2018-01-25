@@ -65,7 +65,7 @@ Some lessons, tutorials and assignments may require to have **Matlab** and **Sim
 If you do not have a valid licence, you can require a 30 days free trial directly at [Mathwork](https://it.mathworks.com/programs/trials/trial_request.html?prodcode=SL). Be sure to have access (or to require access) to the following Matlab products:
  - MATLAB
  - Simulink
- 
+
 If you have the freedom to choose a version, please select *R2016b*.
 
 Full installation instructions for Matlab can be found [here](https://mathworks.com/help/install/ug/install-mathworks-software.html).
@@ -103,7 +103,7 @@ cd ..
 rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
 # if this doesn't go well, read below!
 # now finally build the packages, -j2 force to only use 2 threads
-catkin_make -j2 
+catkin_make -j2
 # once the compilation succeeds, the workspace is ready to be used
 ```
 
@@ -196,7 +196,7 @@ $ git clone https://github.com/robotology/icub-main.git
 $ git clone https://github.com/robotology/icub-contrib-common.git
 $ git clone https://github.com/robotology/robot-testing.git
 $ git clone https://github.com/robotology/codyco-superbuild.git
-$ git clone https://github.com/robotology-playground/event-driven.git
+$ git clone https://github.com/robotology/event-driven.git
 $ git clone https://www.github.com/BVLC/caffe.git
 $ cd caffe
 $ git checkout b2982c7eef65a1b94db6f22fb8bb7caa986e6f29
@@ -240,9 +240,9 @@ $ make install
 ```sh
 $ cd $ROBOT_CODE/caffe
 $ mkdir build && cd build
-# If one needs to compile Caffe without CUDA capabilities please use -DCPU_ONLY=ON 
+# If one needs to compile Caffe without CUDA capabilities please use -DCPU_ONLY=ON
 # otherwise remove it from the line below.
-$ cmake -DBLAS=Open -DCPU_ONLY=ON ../ 
+$ cmake -DBLAS=Open -DCPU_ONLY=ON ../
 $ make all
 $ make runtest
 $ make install
@@ -263,7 +263,7 @@ $ make
 ```sh
 $ cd $ROBOT_CODE/event-driven
 $ mkdir build && cd build
-$ cmake -DV_10BITCODEC:BOOL=ON -DOpenCV_DIR=/usr/share/OpenCV ../
+$ cmake -DBUILD_PROCESSING=ON -DOpenCV_DIR=/usr/share/OpenCV ../
 $ make install
 ```
 
