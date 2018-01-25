@@ -60,33 +60,6 @@ $ sudo apt-get install gnuplot
 $ sudo apt-get install gazebo7 libgazebo7-dev
 ```
 
-## Matlab/Simulink
-Some lessons, tutorials and assignments may require to have **Matlab** and **Simulink** installed.
-If you do not have a valid licence, you can require a 30 days free trial directly at [Mathwork](https://it.mathworks.com/programs/trials/trial_request.html?prodcode=SL). Be sure to have access (or to require access) to the following Matlab products:
- - MATLAB
- - Simulink
-
-If you have the freedom to choose a version, please select *R2016b*.
-
-Full installation instructions for Matlab can be found [here](https://mathworks.com/help/install/ug/install-mathworks-software.html).
-The following are a short extract, specialized for GNU/Linux of the full documentation.
-
-Once you downloaded the correct installer, unzip it.
-Open the terminal and move to the extracted folder and then execute the `install` script with administrator permissions:
-```
-$ sudo ./install
-```
-
-Follow the on-screen instructions. You have to login with your MathWorks account
-
-![Image of MathWorks login in installer](https://github.com/vvv-school/vvv17/blob/master/misc/instructions_matlab_install_login.png)
-
-and when prompted select the correct license you requested (e.g. *Self Serve R2016b Trial* in the following image)
-
-![Image of MathWorks login in installer](https://github.com/vvv-school/vvv17/blob/master/misc/instructions_matlab_install_license.png)
-
-Finalize the installation following the on-screen instructions and by adding the symlink in `/usr/local/bin`.
-
 ## Install ROS packages for the TIAGo robot from sources
 ```sh
 $ cd ~
@@ -134,6 +107,33 @@ In case `rosdep` gives `dpkg-query` errors, you can install the dependencies wit
 ```sh
 $ sudo apt-get install ros-kinetic-joint-state-controller ros-kinetic-controller-manager ros-kinetic-moveit-simple-controller-manager ros-kinetic-moveit-ros-move-group ros-kinetic-imu-sensor-controller  ros-kinetic-joy ros-kinetic-joy-teleop  ros-kinetic-twist-mux ros-kinetic-position-controllers ros-kinetic-moveit-ros-visualization  ros-kinetic-moveit-planners-ompl ros-kinetic-joint-trajectory-controller ros-kinetic-diff-drive-controller
 ```
+
+## Matlab/Simulink
+Some lessons, tutorials and assignments may require to have **Matlab** and **Simulink** installed.
+If you do not have a valid licence, you can require a 30 days free trial directly at [Mathwork](https://it.mathworks.com/programs/trials/trial_request.html?prodcode=SL). Be sure to have access (or to require access) to the following Matlab products:
+ - MATLAB
+ - Simulink
+
+If you have the freedom to choose a version, please select *R2016b*.
+
+Full installation instructions for Matlab can be found [here](https://mathworks.com/help/install/ug/install-mathworks-software.html).
+The following are a short extract, specialized for GNU/Linux of the full documentation.
+
+Once you downloaded the correct installer, unzip it.
+Open the terminal and move to the extracted folder and then execute the `install` script with administrator permissions:
+```
+$ sudo ./install
+```
+
+Follow the on-screen instructions. You have to login with your MathWorks account
+
+![Image of MathWorks login in installer](https://github.com/vvv-school/vvv17/blob/master/misc/instructions_matlab_install_login.png)
+
+and when prompted select the correct license you requested (e.g. *Self Serve R2016b Trial* in the following image)
+
+![Image of MathWorks login in installer](https://github.com/vvv-school/vvv17/blob/master/misc/instructions_matlab_install_license.png)
+
+Finalize the installation following the on-screen instructions and by adding the symlink in `/usr/local/bin`.
 
 ## Setup environment variables
 We assume that you have the following directories available in your home path:
