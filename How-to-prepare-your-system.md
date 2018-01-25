@@ -195,10 +195,10 @@ $ git config --global push.default upstream
 ## Get the code
 ```sh
 $ cd $ROBOT_CODE
+$ git clone https://github.com/robotology/robot-testing.git
 $ git clone https://github.com/robotology/yarp.git
 $ git clone https://github.com/robotology/icub-main.git
 $ git clone https://github.com/robotology/icub-contrib-common.git
-$ git clone https://github.com/robotology/robot-testing.git
 $ git clone https://github.com/robotology/codyco-superbuild.git
 $ git clone https://github.com/robotology/event-driven.git
 $ git clone https://www.github.com/BVLC/caffe.git
@@ -208,17 +208,28 @@ $ git checkout b2982c7eef65a1b94db6f22fb8bb7caa986e6f29
 
 ## Install the code
 
+### Install robot-testing
+```sh
+$ cd $ROBOT_CODE/robot-testing
+$ git checkout devel
+$ mkdir build && cd build
+$ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL ../
+$ make install
+```
+
 ### Install Yarp
 ```sh
 $ cd $ROBOT_CODE/yarp
+$ git checkout devel
 $ mkdir build && cd build
-$ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL -DCREATE_GUIS=ON -DCREATE_LIB_MATH=ON -DCREATE_DEVICE_LIBRARY_MODULES=ON -DENABLE_yarpmod_opencv_grabber=ON ../
+$ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL -DYARP_COMPILE_RTF_ADDONS=ON -DCREATE_GUIS=ON -DCREATE_LIB_MATH=ON -DCREATE_DEVICE_LIBRARY_MODULES=ON -DENABLE_yarpmod_opencv_grabber=ON ../
 $ make install
 ```
 
 ### Install icub-main
 ```sh
 $ cd $ROBOT_CODE/icub-main
+$ git checkout devel
 $ mkdir build && cd build
 $ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL -DENABLE_icubmod_cartesiancontrollerserver=ON -DENABLE_icubmod_cartesiancontrollerclient=ON -DENABLE_icubmod_gazecontrollerclient=ON ../
 $ make install
@@ -229,14 +240,6 @@ $ make install
 $ cd $ROBOT_CODE/icub-contrib-common
 $ mkdir build && cd build
 $ cmake -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL ../
-$ make install
-```
-
-### Install robot-testing
-```sh
-$ cd $ROBOT_CODE/robot-testing
-$ mkdir build && cd build
-$ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL -DENABLE_MIDDLEWARE_PLUGINS=ON ../
 $ make install
 ```
 
@@ -267,7 +270,7 @@ $ make
 ```sh
 $ cd $ROBOT_CODE/event-driven
 $ mkdir build && cd build
-$ cmake -DBUILD_PROCESSING=ON -DOpenCV_DIR=/usr/share/OpenCV ../
+$ cmake -DBUILD_PROCESSING=ON -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL -DOpenCV_DIR=/usr/share/OpenCV ../
 $ make install
 ```
 
