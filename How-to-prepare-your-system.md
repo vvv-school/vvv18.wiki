@@ -95,7 +95,7 @@ mkdir -p catkin_ws/src
 cd catkin_ws/src
 # we set up the workspace with a configuration file that lists all required packages
 wstool init
-wstool merge https://gist.githubusercontent.com/bmagyar/03d507e4adef2e2d92992029eba6815f/raw/5657cbf59b2d975e2fc4a9704e742131c838aa92/tiago-kinetic.rosinstall
+wstool merge https://gist.githubusercontent.com/bmagyar/03d507e4adef2e2d92992029eba6815f/raw/fe6ce6454cc14f0e5db849923bb1273c206404a7/tiago-kinetic.rosinstall
 # download all packages in the workspace configuration
 wstool update
 cd ..
@@ -108,6 +108,7 @@ source devel/setup.bash
 # to verify the setup let's launch a MoveIt demo with TIAGo
 # the robot parameter "steel" refers to the version of TIAGo with the gripper
 roslaunch tiago_moveit_config demo.launch robot:=steel
+# now RViz should open up showing TIAGo and a demo of moveit
 ```
 
 In case something went wrong with `rosdep`, you can install the dependencies with the following command:
