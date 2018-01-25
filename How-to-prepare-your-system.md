@@ -88,47 +88,58 @@ and when prompted select the correct license you requested (e.g. *Self Serve R20
 Finalize the installation following the on-screen instructions and by adding the symlink in `/usr/local/bin`.
 
 ## Install ROS packages for the TIAGo robot from sources
-```
-cd ~
+```sh
+$ cd ~
+
 # create folder catkin workspace
-mkdir -p catkin_ws/src
-cd catkin_ws/src
+$ mkdir -p catkin_ws/src
+$ cd catkin_ws/src
+
 # we set up the workspace with a configuration file that lists all required packages
-wstool init
-wstool merge https://gist.githubusercontent.com/bmagyar/03d507e4adef2e2d92992029eba6815f/raw/fe6ce6454cc14f0e5db849923bb1273c206404a7/tiago-kinetic.rosinstall
+$ wstool init
+$ wstool merge https://gist.githubusercontent.com/bmagyar/03d507e4adef2e2d92992029eba6815f/raw/fe6ce6454cc14f0e5db849923bb1273c206404a7/tiago-kinetic.rosinstall
+
 # download all packages in the workspace configuration
-wstool update
-cd ..
+$ wstool update
+$ cd ..
+
 # the following command parses all packages for their dependencies and tries to install them
-rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
+$ rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
+
 # if this doesn't go well, read below!
 # now finally build the packages, -j2 force to only use 2 threads
-catkin_make -j2
+$ catkin_make -j2
+
 # once the compilation succeeds, the workspace is ready to be used
 ```
 
 ### Verify the installation of TIAGo
-```
-cd ~/catkin_ws
+```sh
+$ cd ~/catkin_ws
+
 # let's add the packages in this workspace to the ROS path by "sourcing" the workspace
-source devel/setup.bash
+$ source devel/setup.bash
+
 # to verify the setup let's launch a MoveIt demo with TIAGo
 # the robot parameter "steel" refers to the version of TIAGo with the gripper
-roslaunch tiago_moveit_config demo.launch robot:=steel
+$ roslaunch tiago_moveit_config demo.launch robot:=steel
+
 # now RViz should open up showing TIAGo and a demo of moveit
 # you can CTRL+C this now, let's try if the Gazebo version is ok too:
-roslaunch tiago_gazebo tiago_gazebo.launch robot:=steel
+$ roslaunch tiago_gazebo tiago_gazebo.launch robot:=steel
+
 # you should see Gazebo pop up now. In a new terminal run
-cd ~/catkin_ws
-source devel/setup.bash
-rostopic list
+$ cd ~/catkin_ws
+$ source devel/setup.bash
+$ rostopic list
+
 # you should see several pages worth of topic names
 # CTRL+C both terminals when you are done
 ```
 
 In case `rosdep` gives `dpkg-query` errors, you can install the dependencies with the following command:
-```
-sudo apt-get install ros-kinetic-joint-state-controller ros-kinetic-controller-manager ros-kinetic-moveit-simple-controller-manager ros-kinetic-moveit-ros-move-group ros-kinetic-imu-sensor-controller  ros-kinetic-joy ros-kinetic-joy-teleop  ros-kinetic-twist-mux ros-kinetic-position-controllers ros-kinetic-moveit-ros-visualization  ros-kinetic-moveit-planners-ompl ros-kinetic-joint-trajectory-controller ros-kinetic-diff-drive-controller
+```sh
+$ sudo apt-get install ros-kinetic-joint-state-controller ros-kinetic-controller-manager ros-kinetic-moveit-simple-controller-manager ros-kinetic-moveit-ros-move-group ros-kinetic-imu-sensor-controller  ros-kinetic-joy ros-kinetic-joy-teleop  ros-kinetic-twist-mux ros-kinetic-position-controllers ros-kinetic-moveit-ros-visualization  ros-kinetic-moveit-planners-ompl ros-kinetic-joint-trajectory-controller ros-kinetic-diff-drive-controller
 ```
 
 ## Setup environment variables
