@@ -189,11 +189,9 @@ export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share
 # matlab
 export PATH=$PATH:/usr/local/MATLAB/R2017b/bin
 export MATLABPATH=${ROBOT_INSTALL}/mex:${ROBOT_INSTALL}/share/WB-Toolbox:${ROBOT_INSTALL}/share/WB-Toolbox/images:${ROBOT_INSTALL}/simmodels
-# export MATLABPATH=${ROBOT_CODE}/codyco-superbuild/build/install/mex:${ROBOT_CODE}/codyco-superbuild/build/install/share/WB-Toolbox:${ROBOT_CODE}/codyco-superbuild/build/install/share/WB-Toolbox/images:${ROBOT_INSTALL}/simmodels
 
 export PATH=${PATH}:${ROBOT_INSTALL}/bin
 export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:${ROBOT_INSTALL}/lib:${ROBOT_INSTALL}/lib/rtf:/opt/ros/kinetic/lib
-# export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib:${ROBOT_CODE}/codyco-superbuild/build/install/share/codyco
 export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib
 ```
 
@@ -212,8 +210,6 @@ $ sudo ln -s $ROBOT_CODE/yarp/scripts/yarp_completion /etc/bash_completion.d/yar
 ```
 
 ## Setup git configuration
-
-In order to install the `codyco-superbuild` software you must have git configured on your machine. If you have already performed the following steps, you can jump to the next section.
 
 ```sh
 $ git config --global user.name "firstname lastname"
@@ -392,14 +388,6 @@ $ cmake .. \
         -DROBOT_NAME="iCubGazeboV2_5"
 $ make install
 ```
-
-<!-- ### Install codyco-superbuild
-```sh
-$ cd $ROBOT_CODE/codyco-superbuild
-$ mkdir build && cd build
-$ cmake -DCODYCO_USES_GAZEBO:BOOL=ON ../
-$ make
-``` -->
 
 ### Install event-driven
 
