@@ -49,7 +49,7 @@ You have to create a Mathwork account and require a trial license of Matlab/Simu
 
 Once you obtained your trial license, you can launch the installer already downloaded in the VM: :x: FIXME
 ```sh
-sudo ~/Downloads/matlab_R2106b_glnxa64/install
+$ sudo ~/Downloads/matlab_R2106b_glnxa64/install
 ```
 and follow the instructions. More details can be found in our [**quick guide**](How-to-prepare-your-system#matlabsimulink).
 Open Matlab to check that the license has been correctly activated.
