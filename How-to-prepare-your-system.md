@@ -389,7 +389,7 @@ $ cmake .. \
 $ make install
 ```
 
-### Install event-driven
+### Install `event-driven`
 
 ```sh
 $ cd $ROBOT_CODE/event-driven
