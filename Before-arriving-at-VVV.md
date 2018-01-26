@@ -27,7 +27,7 @@ We have made available a **Ubuntu** VM 💾
     Open **Parallels Desktop** (in the Applications folder) and choose **File** > **Open**.
     Select the `.vmx` file you want to `import`, then click **Open**. 
 
-- Reserve at least **2048 MB** of memory for the VM.
+- Reserve at least **4096 MB** of memory for the VM (required mainly for running Gazebo/RViz).
 - We also suggest you reserve some Video RAM to smooth out your UX with GUIs. This depends on your system availability, hence there is no recommended size for it.
 
 - VM's **credentials** are:
