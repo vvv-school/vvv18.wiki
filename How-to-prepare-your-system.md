@@ -371,8 +371,7 @@ $ cd $ROBOT_CODE/icub-models
 $ mkdir build && cd build
 $ cmake .. \
         -DCMAKE_BUILD_TYPE=Release \
-        -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL \
-
+        -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL
 $ make install
 ```
 
