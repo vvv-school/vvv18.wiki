@@ -4,6 +4,8 @@
 - 💻 [**Before arriving at VVV**](Before-arriving-at-VVV)
 - 📝 [**How to complete assignments**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-complete-assignments.md) (stick to [**Smoke Testing**](https://github.com/vvv-school/vvv-school.github.io/blob/master/instructions/how-to-complete-assignments.md#smoke-testing))
 ### Material
-- 📖 [**School material**](School-material) 
+- 📖 [**School material**](School-material)
+### Services
+- 🤖 [**Robot booking**]()
 ### AOB
 - 😜 [**"Fun" zone**](Fun-zone)
