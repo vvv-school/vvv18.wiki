@@ -4,6 +4,6 @@
 ### Material
 - 📖 [**School material**](School-material)
 ### Services
-- 🤖 [**Robot booking**]()
+- 🤖 [**Robot booking**](Robot-booking)
 ### AOB
 - 😜 [**"Fun" zone**](Fun-zone)
