@@ -5,7 +5,7 @@ Please, **bring your own laptop** 💻 and install the **Virtual Machine** we pr
 We have made available a **Ubuntu** VM 💾
 
 - Download and install _either one_ of the following two virtualization software:
-  - [**VirtualBox**](https://www.virtualbox.org) (free)
+  - [**VirtualBox**](https://www.virtualbox.org) (free) Preferably the latest version available - 5.2
   - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html) (available with educational discount)
 - Download our **VM** from [**Figshare**](). :x: FIXME
   - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., [_7zip_](http://www.7-zip.org/download.html).
