@@ -9,12 +9,12 @@ We have made available a **Ubuntu** VM 💾
     - We recommend to always install the latest version of VirtualBox.
       - For Linux OSs, please use the official Oracle packages and repositories detailed [here](https://www.virtualbox.org/wiki/Linux_Downloads).
       - For Debian/Ubuntu distributions, here are the commands to install the latest versions of VirtualBox using the official repositories:
-      ```
-      sudo add-apt-repository "deb https://download.virtualbox.org/virtualbox/debian `lsb_release -cs` contrib"
-      wget -q https://www.virtualbox.org/download/oracle_vbox_2016.asc -O- | sudo apt-key add -
-      wget -q https://www.virtualbox.org/download/oracle_vbox.asc -O- | sudo apt-key add -
-      sudo apt-get update
-      sudo apt-get install virtualbox-5.2
+      ```sh
+      $ sudo add-apt-repository "deb https://download.virtualbox.org/virtualbox/debian `lsb_release -cs` contrib"
+      $ wget -q https://www.virtualbox.org/download/oracle_vbox_2016.asc -O- | sudo apt-key add -
+      $ wget -q https://www.virtualbox.org/download/oracle_vbox.asc -O- | sudo apt-key add -
+      $ sudo apt-get update
+      $ sudo apt-get install virtualbox-5.2
       ```
   - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html) (available with educational discount)
 - Download our **VM** from [**Figshare**](). :x: FIXME
