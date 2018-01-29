@@ -2,7 +2,7 @@
 Please, **bring your own laptop** 💻 and install the **Virtual Machine** we prepared for the course to let you get involved in the _hands-on_ sessions.
 
 ### Download our Virtual Machine
-We have made available a **Ubuntu** VM 💾
+We have made available a **Ubuntu** VM 📀
 
 - Download and install _either one_ of the following two virtualization software:
   - [**VirtualBox**](https://www.virtualbox.org/wiki/Downloads) (free)
