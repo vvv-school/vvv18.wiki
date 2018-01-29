@@ -8,16 +8,16 @@ We have made available a **Ubuntu** VM 💾
   - [**VirtualBox**](https://www.virtualbox.org/wiki/Downloads) (free)
     - We recommend to always install the latest version of VirtualBox.
       - For Linux OSs, please use the official Oracle packages and repositories detailed [here](https://www.virtualbox.org/wiki/Linux_Downloads).
-      - For Debian/Ubuntu distributions, here are the commands to install the latest versions of VirtualBox using the official repositories:
-      ```sh
-      $ sudo add-apt-repository "deb https://download.virtualbox.org/virtualbox/debian `lsb_release -cs` contrib"
-      $ wget -q https://www.virtualbox.org/download/oracle_vbox_2016.asc -O- | sudo apt-key add -
-      $ wget -q https://www.virtualbox.org/download/oracle_vbox.asc -O- | sudo apt-key add -
-      $ sudo apt-get update
-      $ sudo apt-get install virtualbox-5.2
-      # If the installation doesn't install / update kernel modules with dkms, execute:
-      $ sudo vboxconfig
-      ```
+        - For Debian/Ubuntu distributions, here are the commands to install the latest versions of VirtualBox using the official repositories:
+        ```sh
+        $ sudo add-apt-repository "deb https://download.virtualbox.org/virtualbox/debian `lsb_release -cs` contrib"
+        $ wget -q https://www.virtualbox.org/download/oracle_vbox_2016.asc -O- | sudo apt-key add -
+        $ wget -q https://www.virtualbox.org/download/oracle_vbox.asc -O- | sudo apt-key add -
+        $ sudo apt-get update
+        $ sudo apt-get install virtualbox-5.2
+        # If the installation doesn't install / update kernel modules with dkms, execute:
+        $ sudo vboxconfig
+        ```
   - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html) (available with educational discount)
 - Download our **VM** from [**Figshare**](). :x: FIXME
   - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., [_7zip_](http://www.7-zip.org/download.html).
