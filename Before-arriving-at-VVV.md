@@ -15,7 +15,6 @@ We have made available a **Ubuntu VM** 📀
         $ wget -q https://www.virtualbox.org/download/oracle_vbox.asc -O- | sudo apt-key add -
         $ sudo apt-get update
         $ sudo apt-get install virtualbox-5.2
-        # If the installation doesn't install / update kernel modules with dkms, execute:
         $ sudo vboxconfig
         ```
   - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html) (available with educational discount)
