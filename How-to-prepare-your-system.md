@@ -151,39 +151,40 @@ We assume that you have the following directories available in your home path:
 You can then create the file `~/.bashrc-dev` containing the following instructions:
 
 ```sh
+echo "--- Loading YARP + iCub + Dev preferences ---"
+
 # to enhance git experience in the console ;)
 PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\033[00;32m\]$(__git_ps1 " (%s)")\[\033[00m\]\$ '
 
 # ccache export
-export PATH=:/usr/lib/ccache/:$PATH
-
+export PATH=/usr/lib/ccache:${PATH}
+ 
 export ROBOT_CODE=~/robot-code
 export ROBOT_INSTALL=~/robot-install
 
 # ros
 source /opt/ros/kinetic/setup.bash
-
+ 
+# caffe configuration
+export Caffe_ROOT=${ROBOT_CODE}/caffe
+export Caffe_DIR=${Caffe_ROOT}/build/install
+ 
+# liblinear
+export LIBSVMLIN_DIR=${ROBOT_CODE}/himrep/liblinear-1.91
+ 
 # YARP + iCub exports
 export YARP_DIR=${ROBOT_INSTALL}
 export ICUB_DIR=${ROBOT_INSTALL}
 export ICUBcontrib_DIR=${ROBOT_INSTALL}
 export RTF_DIR=${ROBOT_INSTALL}
 
-export YARP_COLORED_OUTPUT=1
-
-# caffe configuration
-export Caffe_ROOT=${ROBOT_CODE}/caffe
-export Caffe_DIR=${Caffe_ROOT}/build/install
-
-# liblinear
-export LIBSVMLIN_DIR=${ROBOT_CODE}/himrep/liblinear-1.91
-
+export YARP_COLORED_OUTPUT=1 
+ 
 # gazebo plugins and models
 source /usr/share/gazebo/setup.sh
-export GAZEBO_RESOURCE_PATH=${GAZEBO_RESOURCE_PATH}:${ROBOT_CODE}/share/gazebo/worlds
 export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share/gazebo/models/:${ROBOT_INSTALL}/share/iCub/robots:${ROBOT_INSTALL}/share
 export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share
-
+ 
 # matlab
 export PATH=$PATH:/usr/local/MATLAB/R2017b/bin
 export MATLABPATH=${ROBOT_INSTALL}/mex:${ROBOT_INSTALL}/share/WB-Toolbox:${ROBOT_INSTALL}/share/WB-Toolbox/images:${ROBOT_INSTALL}/simmodels
@@ -191,6 +192,8 @@ export MATLABPATH=${ROBOT_INSTALL}/mex:${ROBOT_INSTALL}/share/WB-Toolbox:${ROBOT
 export PATH=${PATH}:${ROBOT_INSTALL}/bin
 export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:${ROBOT_INSTALL}/lib:${ROBOT_INSTALL}/lib/rtf:/opt/ros/kinetic/lib
 export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib
+
+echo "--- Loading done! ---"
 ```
 
 Finally, do:
