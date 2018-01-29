@@ -59,9 +59,9 @@ $ git config --global push.default upstream
 - Activate the MATLAB installation.
 You have to create a Mathwork account and require a trial license of Matlab/Simulink (visit this [**link**](https://it.mathworks.com/programs/trials/trial_request.html?prodcode=SL)).
 
-Once you obtained your trial license, you can launch the installer already downloaded in the VM: :x: FIXME
+Once you obtained your trial license, you can launch the installer already downloaded in the VM:
 ```sh
-$ sudo ~/Downloads/matlab_R2106b_glnxa64/install
+$ sudo ~/Downloads/matlab_R2107b_glnxa64/install
 ```
 and follow the instructions. More details can be found in our [**quick guide**](How-to-prepare-your-system#matlabsimulink).
 Open Matlab to check that the license has been correctly activated.
