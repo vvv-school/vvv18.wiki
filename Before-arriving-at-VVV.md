@@ -23,7 +23,6 @@ We have made available a **Ubuntu VM** 📀
 - Import the VM with either:
   - **VirtualBox** with the "File --> Import Appliance" menu option, and during the import process:
     - install the [_Oracle VM VirtualBox Extension Pack_](https://www.virtualbox.org/wiki/Downloads) to have additional hardware support on the VM;
-    - installation of _VirtualBox Guest Additions_ is **not** mandatory: it improves VM usability with the host OS but, may break some 3D graphic applications. We suggest not to install it unless strictly necessary, please use the one provided within the VM and placed in `~/icub/Desktop`.
   - **VMWare Player**, during import process:
     - you may be asked to _relax_ some constraints on the _OVA/OVF_ format, click **retry**;
     - you may be asked to install _VMWare Tools_, click **yes**;
