@@ -169,16 +169,13 @@ source /opt/ros/kinetic/setup.bash
 export Caffe_ROOT=${ROBOT_CODE}/caffe
 export Caffe_DIR=${Caffe_ROOT}/build/install
 
-# liblinear
-export LIBSVMLIN_DIR=${ROBOT_CODE}/himrep/liblinear-1.91
-
 # YARP + iCub exports
 export YARP_DIR=${ROBOT_INSTALL}
 export ICUB_DIR=${ROBOT_INSTALL}
 export ICUBcontrib_DIR=${ROBOT_INSTALL}
 export RTF_DIR=${ROBOT_INSTALL}
 
-export YARP_COLORED_OUTPUT=1 
+export YARP_COLORED_OUTPUT=1
 
 # gazebo plugins and models
 source /usr/share/gazebo/setup.sh
@@ -409,9 +406,9 @@ $ mkdir datasets && cd datasets
 $ wget http://www.icub.org/download/software/datasetplayer-demo/testData_20120803_095402.zip
 $ wget http://www.icub.org/download/software/datasetplayer-demo/dataDisparity.zip
 $ wget -O vvv18-eventdriven-dataset.tar.gz https://ndownloader.figshare.com/files/10322340
-$ wget https://data.mendeley.com/datasets/g7vvyk6gds/1/files/ffe5bac4-1ded-4bfd-a595-ef5393e69304/iCW.tar.gz
+$ wget -O iCW-vvv18.tar.gz https://ndownloader.figshare.com/files/10322337
 $ unzip testData_20120803_095402.zip
 $ unzip dataDisparity.zip
 $ tar -xvzf vvv18-eventdriven-dataset.tar.gz
-$ tar -zxvf iCW.tar.gz
+$ tar -xvzf iCW-vvv18.tar.gz
 ```
