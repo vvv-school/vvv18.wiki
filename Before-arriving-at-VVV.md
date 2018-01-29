@@ -22,7 +22,7 @@ We have made available a **Ubuntu** VM 💾
 - Download our **VM** from [**Figshare**](). :x: FIXME
   - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., [_7zip_](http://www.7-zip.org/download.html).
 - Import the VM with either:
-  - **VirtualBox**, during import process:
+  - **VirtualBox** with the "File --> Import Appliance" menu option, and during the import process:
     - install the [_Oracle VM VirtualBox Extension Pack_](https://www.virtualbox.org/wiki/Downloads) to have additional hardware support on the VM;
     - installation of _VirtualBox Guest Additions_ is **not** mandatory: it improves VM usability with the host OS but, may break some 3D graphic applications. We suggest not to install it unless strictly necessary, please use the one provided within the VM and placed in `~/icub/Desktop`.
   - **VMWare Player**, during import process:
