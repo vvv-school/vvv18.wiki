@@ -133,11 +133,11 @@ $ sudo ./install
 
 Follow the on-screen instructions. You have to login with your MathWorks account
 
-![Image of MathWorks login in installer](https://github.com/vvv-school/vvv17/blob/master/misc/instructions_matlab_install_login.png)
+![Image of MathWorks login in installer](https://github.com/vvv-school/vvv18/blob/master/misc/instructions_matlab_install_login.jpeg)
 
-and when prompted select the correct license you requested (e.g. *Self Serve R2016b Trial* in the following image)
+and when prompted select the correct license you requested (e.g. *Trial Package* in the following image)
 
-![Image of MathWorks login in installer](https://github.com/vvv-school/vvv17/blob/master/misc/instructions_matlab_install_license.png)
+![Image of MathWorks login in installer](https://github.com/vvv-school/vvv18/blob/master/misc/instructions_matlab_install_license.jpeg)
 
 Finalize the installation following the on-screen instructions and by adding the symlink in `/usr/local/bin`.
 
