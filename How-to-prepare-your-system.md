@@ -394,7 +394,10 @@ $ make install
 ```sh
 $ cd $ROBOT_CODE/event-driven
 $ mkdir build && cd build
-$ cmake -DBUILD_PROCESSING=ON -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL -DOpenCV_DIR=/usr/share/OpenCV ../
+$ cmake ..\
+        -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL \
+        -DBUILD_PROCESSING=ON \
+        -DOpenCV_DIR=/usr/share/OpenCV
 $ make install
 ```
 
