@@ -158,20 +158,20 @@ PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[0
 
 # ccache export
 export PATH=/usr/lib/ccache:${PATH}
- 
+
 export ROBOT_CODE=~/robot-code
 export ROBOT_INSTALL=~/robot-install
 
 # ros
 source /opt/ros/kinetic/setup.bash
- 
+
 # caffe configuration
 export Caffe_ROOT=${ROBOT_CODE}/caffe
 export Caffe_DIR=${Caffe_ROOT}/build/install
- 
+
 # liblinear
 export LIBSVMLIN_DIR=${ROBOT_CODE}/himrep/liblinear-1.91
- 
+
 # YARP + iCub exports
 export YARP_DIR=${ROBOT_INSTALL}
 export ICUB_DIR=${ROBOT_INSTALL}
@@ -179,12 +179,12 @@ export ICUBcontrib_DIR=${ROBOT_INSTALL}
 export RTF_DIR=${ROBOT_INSTALL}
 
 export YARP_COLORED_OUTPUT=1 
- 
+
 # gazebo plugins and models
 source /usr/share/gazebo/setup.sh
 export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share/gazebo/models/:${ROBOT_INSTALL}/share/iCub/robots:${ROBOT_INSTALL}/share
 export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share
- 
+
 # matlab
 export PATH=$PATH:/usr/local/MATLAB/R2017b/bin
 export MATLABPATH=${ROBOT_INSTALL}/mex:${ROBOT_INSTALL}/share/WB-Toolbox:${ROBOT_INSTALL}/share/WB-Toolbox/images:${ROBOT_INSTALL}/simmodels
@@ -394,7 +394,7 @@ $ make install
 ```sh
 $ cd $ROBOT_CODE/event-driven
 $ mkdir build && cd build
-$ cmake ..\
+$ cmake .. \
         -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL \
         -DBUILD_PROCESSING=ON \
         -DOpenCV_DIR=/usr/share/OpenCV
