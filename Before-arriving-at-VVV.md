@@ -64,19 +64,6 @@ $ sudo ~/Downloads/matlab_R2017b_glnxa64/install
 and follow the instructions. More details can be found in our [**quick guide**](How-to-prepare-your-system#matlabsimulink).
 Open Matlab to check that the license has been correctly activated.
 
-⚠️ Because of the need to activate Matlab on a person-basis, you have to finalize the installation of `codyco-superbuild` now. To do so, open the terminal, move to the `codyco-superbuild` build directory:
-```sh
-$ cd $ROBOT_CODE/codyco-superbuild/build
-```
-update the CMake configuration:
-```sh
-$ cmake . -DCODYCO_USES_MATLAB:BOOL=ON
-```
-and finally, compile the code:
-```sh
-$ make
-```
-
 ## Test your installation
 Set your namespace to prevent a clash with other students when connected to the same network:
 ```sh
