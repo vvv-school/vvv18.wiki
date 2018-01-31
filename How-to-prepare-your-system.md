@@ -387,7 +387,7 @@ $ git checkout feature/useGeneratedModels
 $ mkdir -p build && cd build
 $ cmake .. \
         -DCMAKE_BUILD_TYPE=Release \
-        -DCMAKE_INSTALL_PREFIX=${IIT_INSTALL} \
+        -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL \
         -DROBOT_NAME="iCubGazeboV2_5"
 $ make install
 ```
