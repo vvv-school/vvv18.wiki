@@ -84,6 +84,7 @@ $ rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
 
 # if this doesn't go well, read below!
 # build the packages
+$ source /opt/ros/kinetic/setup.bash
 $ catkin_make -j2
 ```
 
