@@ -79,6 +79,8 @@ $ cd ..
 
 # parse all packages for their dependencies and install them
 $ rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
+# This command will say that some packages could not have rosdep keys resolved.
+# It is not a real error, keep going with the next steps.
 
 # if this doesn't go well, read below!
 # build the packages
