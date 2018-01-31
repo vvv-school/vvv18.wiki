@@ -207,12 +207,6 @@ $ echo "source ~/.bashrc-dev" >> ~/.bashrc
 
 And restart the `bash`.
 
-## Setup Yarp autocompletion
-
-```sh
-$ sudo ln -s $ROBOT_CODE/yarp/scripts/yarp_completion /etc/bash_completion.d/yarp_completion
-```
-
 ## Setup git configuration
 
 ```sh
@@ -284,6 +278,12 @@ $ cmake .. \
         -DCREATE_DEVICE_LIBRARY_MODULES=ON \
         -DENABLE_yarpmod_opencv_grabber=ON
 $ make install
+```
+
+#### Setup Yarp autocompletion
+
+```sh
+$ sudo ln -s $ROBOT_CODE/yarp/scripts/yarp_completion /etc/bash_completion.d/yarp_completion
 ```
 
 ### Install `icub-main`
