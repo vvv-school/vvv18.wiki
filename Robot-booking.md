@@ -8,5 +8,5 @@ You can book time slots of 30 minutes on the two available robots using the foll
 
 | | 🤖 :black_circle: | 🤖 :purple_heart: |
 | :---: | :---: |  :---: |
-| **Cameras** | **Standard** | **Neuromorphic** |
-| **Dynamics** | **Estimation only** | **Full Torque Control** |
+| **Cameras** | Standard | Neuromorphic |
+| **Dynamics** | Estimation only | Full Torque Control |
