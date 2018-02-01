@@ -1,4 +1,12 @@
 You can book time slots of 30 minutes on the two available robots using the following polls:
 
-- [:black_circle: 🤖 **Black**](https://doodle.com/poll/hbrewvbs3yvh75nr)
-- [:purple_heart: 🤖 **Purple**](https://doodle.com/poll/st8c4t2mq57v2fs8) 
+- [:black_circle: 🤖 **Blacky**](https://doodle.com/poll/hbrewvbs3yvh75nr)
+- [:purple_heart: 🤖 **Lily**](https://doodle.com/poll/st8c4t2mq57v2fs8)
+
+### Robots Characteristics
+**Blacky** and **Lily** are mostly equivalent, except for the following peculiarities:
+
+| | 🤖 :black_circle: | 🤖 :purple_heart: |
+| :---: | :---: |  :---: |
+| **Cameras** | **Standard** | **Neuromorphic** |
+| **Dynamics** | **Estimation only** | **Full Torque Control** |
