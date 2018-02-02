@@ -1,4 +1,4 @@
-## Day 1 - Tuesday
+## `Day 1` - Tuesday 06/02
 
 >### Git Basics
 > Teachers: **U. Pattacini**
@@ -14,7 +14,7 @@
 >- [`tutorial_yarp-rpc`](https://github.com/vvv-school/tutorial_yarp-rpc)
 >- [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
 
-## Day 2 - Wednesday
+## `Day 2` - Wednesday 07/02
 
 ### YARP
 > Teachers: **L. Natale**; TA: _N. Genesio, B. Magyar_
@@ -26,12 +26,12 @@
 >### Evening talk
 >- ["_Sustainable Human-Centered Robots_"](../blob/master/material/evening-talks/luis-sentis.pdf) by [**Luis Sentis**](http://icub.org/winterschool/abstract-sentis.html#abstract).
 
-## Day 3 - Thursday
+## `Day 3` - Thursday 08/02
 
 ### Robot Kinematics
 > Teachers: **U. Pattacini**; TA: _N. Genesio, B. Magyar_
 
-## Day 4 - Friday
+## `Day 4` - Friday 09/02
 
 ### Robot Vision
 > Teachers: **A. Bernardino, V. Tikhanoff**; TA: _V. Vasco, B. Magyar, C. Fantacci_
@@ -39,7 +39,7 @@
 >### Evening talk
 >- ["_Humanoids capable of merging: a fundamental cognitive mechanism for meaning creation in the motoric, perceptual and language space_"](../blob/master/material/evening-talks/katerina-pastra.pdf) by [**Katerina Pastra**](http://icub.org/winterschool/abstract-pastra.html#abstract).
 
-## Day 5 - Saturday
+## `Day 5` - Saturday 10/02
 
 ### Robot Dynamics
 > Teachers: **D. Pucci**; TA: _S. Traversaro, D. Ferigo_
@@ -47,10 +47,10 @@
 >### Evening talk
 >- ["_Data Driven Robotics and Reinforcement Learning at DeepMind_"](../blob/master/material/evening-talks/francesco-nori.pdf) by [**Francesco Nori**](http://icub.org/winterschool/abstract-nori.html#abstract).
 
-## Day 6 - Sunday
+## `Day 6` - Sunday 11/02
 > Free Day 🆓🆒 ✨🍷🌅
 
-## Day 7 - Monday
+## `Day 7` - Monday 12/02
 
 ### Event Based Vision
 > Teachers: **C. Bartolozzi, A. Glover**; TA: _V. Vasco, C. Fantacci_
@@ -58,12 +58,12 @@
 >### Evening talk
 >- ["_3D object modelling, recognition and tracking with an application to action learning_"](../blob/master/material/evening-talks/michael-zillich.pdf) by [**Michael Zillich**](http://icub.org/winterschool/abstract-zillich.html#abstract).
 
-## Day 8 - Tuesday
+## `Day 8` - Tuesday 13/02
 
 ### Machine Learning & Deep Learning
 > Teachers: **F. Anselmi**; TA: _G. Pasquale, E. Maiettini_
 
-## Day 9 - Wednesday
+## `Day 9` - Wednesday 15/02
 
 ### Group Work
 > TA: _S. Traversaro, D. Ferigo, G. Pasquale_
@@ -71,7 +71,7 @@
 >### Evening talk
 >- ["_Bridging the Chasm - how to do your innovation more efficiently than I did_"](../blob/master/material/evening-talks/rich-walker.pdf) by [**Rich Walker**](http://icub.org/winterschool/abstract-walker.html#abstract).
 
-## Day 10 - Thursday
+## `Day 10` - Thursday 15/02
 
 ### Group Work
 > TA: _S. Traversaro, D. Ferigo, G. Pasquale_
