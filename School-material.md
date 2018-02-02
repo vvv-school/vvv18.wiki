@@ -2,7 +2,7 @@
 
 >### Git Basics
 > Teachers: **U. Pattacini**
->- [Crash course]()
+>- [Crash course](../blob/master/material/git/git.pdf)
 >- [`assignment_git`](https://github.com/vvv-school/assignment_git)
 
 >### YARP
