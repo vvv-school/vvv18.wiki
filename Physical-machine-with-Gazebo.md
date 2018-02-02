@@ -1,4 +1,4 @@
-If you feel that your VM slows down tremendously when doing the hands-on/assignments with Gazebo, you might consider connecting to our physical machine where Gazebo can run smoothly.
+If your VM slows down tremendously when you're doing the hands-on/assignments with Gazebo, you might consider connecting to our physical machine where Gazebo can run smoothly.
 
 💻 Connect to the machine tagged as **IITICUBLAP052** by plugging a network cable to one of the available slots of the switch.
 
