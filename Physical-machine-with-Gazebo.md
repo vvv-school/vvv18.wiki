@@ -9,7 +9,7 @@ If your VM slows down tremendously when you're doing the hands-on/assignments wi
 - Netmask: **255.255.255.0**
 - DNS: **10.0.0.1**
 - Gateway: **10.0.0.1**
-- Pick up the static IP address listed in the table below:
+- Pick up the static IP address we assigned you from the table below:
   - |IP address|User|
     |:---:|:---:|
     |10.0.0.60|[@atabakd](https://github.com/atabakd)|
