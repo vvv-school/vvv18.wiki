@@ -52,10 +52,10 @@
 
 ## Day 9 - Wednesday
 
-### Projects
+### Group Work
 > TA: _S. Traversaro, D. Ferigo, G. Pasquale_
 
 ## Day 10 - Thursday
 
-### Projects
+### Group Work
 > TA: _S. Traversaro, D. Ferigo, G. Pasquale_
