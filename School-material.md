@@ -63,7 +63,7 @@
 ### Machine Learning & Deep Learning
 > Teachers: **F. Anselmi**; TA: _G. Pasquale, E. Maiettini_
 
-## `Day 9` - Wednesday 15/02
+## `Day 9` - Wednesday 14/02
 
 ### Group Work
 > TA: _S. Traversaro, D. Ferigo, G. Pasquale_
