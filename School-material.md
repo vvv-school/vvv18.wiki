@@ -26,7 +26,7 @@
 > Teachers: **B. Magyar**; TA: _N. Genesio_
 
 >### Evening talk
->- [Sustainable Human-Centered Robots](../blob/master/material/evening-talks/luis-sentis.pdf) by [**Luis Sentis**](http://icub.org/winterschool/abstract-sentis.html#abstract).
+>- ["_Sustainable Human-Centered Robots_"](../blob/master/material/evening-talks/luis-sentis.pdf) by [**Luis Sentis**](http://icub.org/winterschool/abstract-sentis.html#abstract).
 
 ## Day 3 - Thursday
 
@@ -39,7 +39,7 @@
 > Teachers: **A. Bernardino, V. Tikhanoff**; TA: _V. Vasco, B. Magyar, C. Fantacci_
 
 >### Evening talk
->- [Humanoids capable of merging: a fundamental cognitive mechanism for meaning creation in the motoric, perceptual and language space](../blob/master/material/evening-talks/katerina-pastra.pdf) by [**Katerina Pastra**](http://icub.org/winterschool/abstract-pastra.html#abstract).
+>- ["_Humanoids capable of merging: a fundamental cognitive mechanism for meaning creation in the motoric, perceptual and language space_"](../blob/master/material/evening-talks/katerina-pastra.pdf) by [**Katerina Pastra**](http://icub.org/winterschool/abstract-pastra.html#abstract).
 
 ## Day 5 - Saturday
 
@@ -47,7 +47,7 @@
 > Teachers: **D. Pucci**; TA: _S. Traversaro, D. Ferigo_
 
 >### Evening talk
->- [Data Driven Robotics and Reinforcement Learning at DeepMind](../blob/master/material/evening-talks/francesco-nori.pdf) by [**Francesco Nori**](http://icub.org/winterschool/abstract-nori.html#abstract).
+>- ["_Data Driven Robotics and Reinforcement Learning at DeepMind_"](../blob/master/material/evening-talks/francesco-nori.pdf) by [**Francesco Nori**](http://icub.org/winterschool/abstract-nori.html#abstract).
 
 ## Day 6 - Sunday
 > Free Day 🆓🆒 ✨🍷🌅
@@ -58,7 +58,7 @@
 > Teachers: **C. Bartolozzi, A. Glover**; TA: _V. Vasco, C. Fantacci_
 
 >### Evening talk
->- [3D object modelling, recognition and tracking with an application to action learning](../blob/master/material/evening-talks/michael-zillich.pdf) by [**Michael Zillich**](http://icub.org/winterschool/abstract-zillich.html#abstract).
+>- ["_3D object modelling, recognition and tracking with an application to action learning_"](../blob/master/material/evening-talks/michael-zillich.pdf) by [**Michael Zillich**](http://icub.org/winterschool/abstract-zillich.html#abstract).
 
 ## Day 8 - Tuesday
 
@@ -71,7 +71,7 @@
 > TA: _S. Traversaro, D. Ferigo, G. Pasquale_
 
 >### Evening talk
->- [Bridging the Chasm - how to do your innovation more efficiently than I did](../blob/master/material/evening-talks/rich-walker.pdf) by [**Rich Walker**](http://icub.org/winterschool/abstract-walker.html#abstract).
+>- ["_Bridging the Chasm - how to do your innovation more efficiently than I did_"](../blob/master/material/evening-talks/rich-walker.pdf) by [**Rich Walker**](http://icub.org/winterschool/abstract-walker.html#abstract).
 
 ## Day 10 - Thursday
 
