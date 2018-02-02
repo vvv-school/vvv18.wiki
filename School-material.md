@@ -24,29 +24,30 @@
 
 ## Day 3 - Thursday
 
-### Kinematics
+### Robot Kinematics
 > Teachers: _U. Pattacini_; TA: _N. Genesio, B. Magyar_
 
 ## Day 4 - Friday
 
-### Vision
+### Robot Vision
 > Teachers: _A. Bernardino, V. Tikhanoff_; TA: _V. Vasco, B. Magyar, C. Fantacci_
 
 ## Day 5 - Saturday
 
-### Dynamics
+### Robot Dynamics
 > Teachers: _D. Pucci_; TA: _S. Traversaro, D. Ferigo_
 
 ## Day 6 - Sunday
+> Free Day 🆓🆒 ✨🍷🌅
 
 ## Day 7 - Monday
 
-### Event Driven Vision
+### Event Based Vision
 > Teachers: _C. Bartolozzi, A. Glover_; TA: _V. Vasco, C. Fantacci_
 
 ## Day 8 - Tuesday
 
-### Machine Learning and Deep Learning
+### Machine Learning & Deep Learning
 > Teachers: _L. Rosasco_; TA: _G. Pasquale, E. Maiettini_
 
 ## Day 9 - Wednesday
