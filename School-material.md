@@ -1,5 +1,3 @@
-# Slides & Hands-on
-
 ## Day 1 - Tuesday
 
 >### Git Basics
