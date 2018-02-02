@@ -8,8 +8,7 @@
 >- [`assignment_git`]()
 
 >### YARP
-> Teacher: L. Natale
-> TA: N. Genesio, B. Magyar
+> Teacher: L. Natale; TA: N. Genesio, B. Magyar
 >- [Introduction to software middleware]()
 >- [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
 >- [`tutorial_yarp-ports`](https://github.com/vvv-school/tutorial_yarp-ports)
@@ -19,41 +18,35 @@
 ## Day 2 - Wednesday
 
 ### YARP
-> Teacher: L. Natale
-> TA: N. Genesio, B. Magyar
+> Teacher: L. Natale; TA: N. Genesio, B. Magyar
 >- [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
 
 ## Day 3 - Thursday
 
 ### Kinematics
-> Teacher: U. Pattacini
-> TA: N. Genesio, B. Magyar
+> Teacher: U. Pattacini; TA: N. Genesio, B. Magyar
 
 ## Day 4 - Friday
 
 ### Vision
-> Teacher: A. Bernardino, V. Tikhanoff
-> TA: V. Vasco, B. Magyar, C. Fantacci
+> Teacher: A. Bernardino, V. Tikhanoff; TA: V. Vasco, B. Magyar, C. Fantacci
 
 ## Day 5 - Saturday
 
 ### Dynamics
-> Teacher: D. Pucci
-> TA: S. Traversaro, D. Ferigo
+> Teacher: D. Pucci; TA: S. Traversaro, D. Ferigo
 
 ## Day 6 - Sunday
 
 ## Day 7 - Monday
 
 ### Event Driven Vision
-> Teacher: C. Bartolozzi, A. Glover
-> TA: V. Vasco, C. Fantacci
+> Teacher: C. Bartolozzi, A. Glover; TA: V. Vasco, C. Fantacci
 
 ## Day 8 - Tuesday
 
 ### Machine Learning and Deep Learning
-> Teacher: L. Rosasco
-> TA: G. Pasquale, E. Maiettini
+> Teacher: L. Rosasco; TA: G. Pasquale, E. Maiettini
 
 ## Day 9 - Wednesday
 
