@@ -1,4 +1,4 @@
-If your VM slows down tremendously when you're doing the hands-on/assignments with Gazebo, you might consider connecting to our physical machine where Gazebo can run smoothly.
+If your VM slows down tremendously when you're doing the hands-on with Gazebo, you might consider connecting to our physical machine where Gazebo can run smoothly.
 
 ### Instructions
 
