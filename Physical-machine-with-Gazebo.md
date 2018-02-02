@@ -1,13 +1,12 @@
 If you feel that your VM slows down tremendously when doing the hands-on/assignments with Gazebo, you might consider connecting to our physical machine where Gazebo can run smoothly.
 
-💻 Plug a network cable to one of the available slots of the switch connected to the laptop that is tagged as **IITICUBLAP052**.
+💻 Connect to the machine tagged as **IITICUBLAP052** by plugging a network cable to one of the available slots of the switch.
 
 📝 Change the settings of the wired network of your host machine according to the following parameters:
 
 - Netmask: **255.255.255.0**
 - DNS: **10.0.0.1**
 - Gateway: **10.0.0.1**
-- IP address: look at the table below
 
 |IP address|User|
 |:---:|:---:|
