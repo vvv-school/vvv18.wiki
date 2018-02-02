@@ -3,7 +3,7 @@
 >### Git Basics
 > Teachers: **U. Pattacini**
 >- [Crash course]()
->- [`assignment_git`]()
+>- [`assignment_git`](https://github.com/vvv-school/assignment_git)
 
 >### YARP
 > Teachers: **L. Natale**; TA: _N. Genesio, B. Magyar_
