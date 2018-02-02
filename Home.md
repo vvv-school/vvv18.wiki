@@ -7,6 +7,6 @@
 - 📖 [**School material**](School-material)
 ### Services
 - 🤖 [**Robot booking**](Robot-booking)
-- :computer: [**Physical machine with Gazebo**](Physical-machine-with-Gazebo)
+- 🖥 [**Physical machine with Gazebo**](Physical-machine-with-Gazebo)
 ### AOB
 - 😜 [**"Fun" zone**](Fun-zone)
