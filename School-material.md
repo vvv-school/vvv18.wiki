@@ -19,8 +19,11 @@
 ## Day 2 - Wednesday
 
 ### YARP
-> Teachers: **L. Natale, B. Magyar**; TA: _N. Genesio_
+> Teachers: **L. Natale**; TA: _N. Genesio, B. Magyar_
 >- [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
+
+### ROS
+> Teachers: **B. Magyar**; TA: _N. Genesio_
 
 ## Day 3 - Thursday
 
