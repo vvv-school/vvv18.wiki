@@ -48,7 +48,7 @@
 ## Day 8 - Tuesday
 
 ### Machine Learning & Deep Learning
-> Teachers: _L. Rosasco_; TA: _G. Pasquale, E. Maiettini_
+> Teachers: _F. Anselmi_; TA: _G. Pasquale, E. Maiettini_
 
 ## Day 9 - Wednesday
 
