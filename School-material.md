@@ -12,6 +12,7 @@
 >- [Introduction to software middleware]()
 >- [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
 >- [`tutorial_yarp-ports`](https://github.com/vvv-school/tutorial_yarp-ports)
+>- [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
 >- [`tutorial_yarp-rpc`](https://github.com/vvv-school/tutorial_yarp-rpc)
 >- [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
 
