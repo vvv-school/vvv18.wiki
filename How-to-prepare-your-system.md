@@ -1,5 +1,3 @@
-## Introduction
-
 This guide walks you through the steps required to prepare our Ubuntu VM used for the VVV school.
 
 ## Install dependencies
