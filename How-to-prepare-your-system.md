@@ -134,11 +134,11 @@ $ sudo ./install
 
 Follow the on-screen instructions. You have to login with your MathWorks account
 
-![Image of MathWorks login in installer](https://github.com/vvv-school/vvv18/blob/master/misc/instructions_matlab_install_login.jpeg)
+![Image of MathWorks login in installer](https://github.com/vvv-school/vvv18/blob/master/misc/instructions_matlab_install_login.jpg)
 
 and when prompted select the correct license you requested (e.g. *Trial Package* in the following image)
 
-![Image of MathWorks login in installer](https://github.com/vvv-school/vvv18/blob/master/misc/instructions_matlab_install_license.jpeg)
+![Image of MathWorks login in installer](https://github.com/vvv-school/vvv18/blob/master/misc/instructions_matlab_install_license.jpg)
 
 Finalize the installation following the on-screen instructions and by adding the symlink in `/usr/local/bin`.
 
