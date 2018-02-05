@@ -19,7 +19,7 @@ We have made available a **Ubuntu VM** 📀
         ```
   - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html) (available with educational discount)
 - Download our **VM** from [**Figshare**](https://figshare.com/articles/iCub_Ubuntu_16_04x64_Virtual_Machine/4815046/4).
-  - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., [_7zip_](http://www.7-zip.org/download.html).
+  - The VM is archived within **multiple RAR files**. Use your preferred tool to unpack the VM.
 - Import the VM with either:
   - **VirtualBox** with the "File --> Import Appliance" menu option, and during the import process:
     - install the [_Oracle VM VirtualBox Extension Pack_](https://www.virtualbox.org/wiki/Downloads) to have additional hardware support on the VM;
