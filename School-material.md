@@ -1,5 +1,7 @@
 ## `Day 1` - Tuesday 06/02
 
+> [Welcome](../blob/master/material/vvv18-welcome.pdf)
+
 >### Git Basics
 > Teachers: **U. Pattacini**
 >- [Crash course](../blob/master/material/git/git.pdf)
@@ -7,7 +9,8 @@
 
 >### YARP
 > Teachers: **L. Natale**; TA: _N. Genesio, B. Magyar_
->- [Introduction to software middleware]()
+>- [Introduction to software middleware](../blob/master/material/yarp/vvv18-software-middleware.pdf)
+>- [The YARP middleware](../blob/master/material/yarp/vvv18-yarp-code.pdf)
 >- [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
 >- [`tutorial_yarp-ports`](https://github.com/vvv-school/tutorial_yarp-ports)
 >- [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
