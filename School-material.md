@@ -20,8 +20,8 @@
 
 ### YARP
 > Teachers: **L. Natale**; TA: _N. Genesio, B. Magyar_
->- [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
 >- [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
+>- [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
 >- [`assignment_motor-control`](https://github.com/vvv-school/assignment_motor-control)
 
 ### ROS
