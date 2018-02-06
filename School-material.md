@@ -33,7 +33,7 @@
 
 ### Robot Kinematics
 > Teachers: **U. Pattacini**; TA: _N. Genesio, B. Magyar_
->- [Introduction to Robot Kinematics]()
+>- [Introduction to Robot Kinematics](../blob/master/material/kinematics/kinematics.pdf)
 >- [`tutorial_inverse-kinematics`](https://github.com/vvv-school/tutorial_inverse-kinematics)
 >- [`assignment_inverse-kinematics`](https://github.com/vvv-school/assignment_inverse-kinematics)
 >- [`tutorial_cartesian-interface`](https://github.com/vvv-school/tutorial_cartesian-interface)
