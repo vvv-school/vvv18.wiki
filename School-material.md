@@ -1,6 +1,6 @@
 ## `Day 1` - Tuesday 06/02
 
-> [Welcome](../blob/master/material/vvv18-welcome.pdf)
+>### [Welcome](../blob/master/material/vvv18-welcome.pdf)
 
 >### Git Basics
 > Teachers: **U. Pattacini**
