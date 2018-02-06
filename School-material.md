@@ -15,13 +15,14 @@
 >- [`tutorial_yarp-ports`](https://github.com/vvv-school/tutorial_yarp-ports)
 >- [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
 >- [`tutorial_yarp-rpc`](https://github.com/vvv-school/tutorial_yarp-rpc)
->- [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
 
 ## `Day 2` - Wednesday 07/02
 
 ### YARP
 > Teachers: **L. Natale**; TA: _N. Genesio, B. Magyar_
 >- [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
+>- [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
+>- [`assignment_motor-control`](https://github.com/vvv-school/assignment_motor-control)
 
 ### ROS
 > Teachers: **B. Magyar**; TA: _N. Genesio_
