@@ -21,6 +21,7 @@
 ### YARP
 > Teachers: **L. Natale**; TA: _N. Genesio, B. Magyar_
 >- [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
+>- [`Slides joint level motor control`](../blob/master/material/yarp/vvv18-yarp-motor-control.pdf)
 >- [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
 >- [`assignment_motor-control`](https://github.com/vvv-school/assignment_motor-control) ☠️ 
 
