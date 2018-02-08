@@ -28,6 +28,7 @@
 ### ROS
 > Teachers: **B. Magyar**; TA: _N. Genesio_
 >- [Slides for the Robot Operating System](../blob/master/material/ros/VVV18-ROS.pdf)
+>- [`tutorial_ros`](https://github.com/vvv-school/tutorial_ros)
 
 >### Evening talk
 >- ["_Sustainable Human-Centered Robots_"](../blob/master/material/evening-talks/luis-sentis.pdf) by [**Luis Sentis**](http://icub.org/winterschool/abstract-sentis.html#abstract).
