@@ -48,6 +48,11 @@
 
 ### Robot Vision
 > Teachers: **A. Bernardino, V. Tikhanoff**; TA: _V. Vasco, B. Magyar, C. Fantacci_
+>- [Basics of Computer Vision]()
+>- [Robot Vision Slides]()
+>- [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
+>- [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
+>- [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob) 🔨
 
 >### Evening talk
 >- ["_Humanoids capable of merging: a fundamental cognitive mechanism for meaning creation in the motoric, perceptual and language space_"](../blob/master/material/evening-talks/katerina-pastra.pdf) by [**Katerina Pastra**](http://icub.org/winterschool/abstract-pastra.html#abstract).
