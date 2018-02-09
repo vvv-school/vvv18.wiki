@@ -48,7 +48,8 @@
 
 ### Robot Vision
 > Teachers: **A. Bernardino, V. Tikhanoff**; TA: _V. Vasco, B. Magyar, C. Fantacci_
->- [Basics of Computer Vision]()
+>- [Basics of Computer Vision part 1](../blob/master/material/vision/vvv18_Image_features.pdf)
+>- [Basics of Computer Vision part 2](../blob/master/material/vision/vvv2018.pdf)
 >- [Robot Vision Slides](../blob/master/material/vision/vvv18-robot-vision.pdf)
 >- [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
 >- [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
