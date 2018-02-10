@@ -4,31 +4,31 @@
 
 >### Git Basics
 > Teachers: **U. Pattacini**
->- 🔨 [Crash course](../blob/master/material/git/git.pdf)
+>- 📖 [Crash course](../blob/master/material/git/git.pdf)
 >- 🎖 [`assignment_git`](https://github.com/vvv-school/assignment_git)
 
 >### YARP
 > Teachers: **L. Natale**; TA: _N. Genesio, B. Magyar_
->- 🔨 [Introduction to software middleware](../blob/master/material/yarp/vvv18-software-middleware.pdf)
->- 🔨 [The YARP middleware](../blob/master/material/yarp/vvv18-yarp-code.pdf)
->- 📖 [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
->- 📖 [`tutorial_yarp-ports`](https://github.com/vvv-school/tutorial_yarp-ports)
->- 📖 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
->- 📖 [`tutorial_yarp-rpc`](https://github.com/vvv-school/tutorial_yarp-rpc)
+>- 📖 [Introduction to software middleware](../blob/master/material/yarp/vvv18-software-middleware.pdf)
+>- 📖 [The YARP middleware](../blob/master/material/yarp/vvv18-yarp-code.pdf)
+>- 🔨 [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
+>- 🔨 [`tutorial_yarp-ports`](https://github.com/vvv-school/tutorial_yarp-ports)
+>- 🔨 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
+>- 🔨 [`tutorial_yarp-rpc`](https://github.com/vvv-school/tutorial_yarp-rpc)
 
 ## `Day 2` - Wednesday 07/02
 
 ### YARP
 > Teachers: **L. Natale**; TA: _N. Genesio, B. Magyar_
->- 🔨 [Slides joint level motor control](../blob/master/material/yarp/vvv18-yarp-motor-control.pdf)
->- 📖 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
->- 📖 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
+>- 📖 [Slides joint level motor control](../blob/master/material/yarp/vvv18-yarp-motor-control.pdf)
+>- 🔨 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
+>- 🔨 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
 >- 🎖 [`assignment_motor-control`](https://github.com/vvv-school/assignment_motor-control)
 
 ### ROS
 > Teachers: **B. Magyar**; TA: _N. Genesio_
->- 🔨 [Slides for the Robot Operating System](../blob/master/material/ros/VVV18-ROS.pdf)
->- 📖 [`tutorial_ros`](https://github.com/vvv-school/tutorial_ros)
+>- 📖 [Slides for the Robot Operating System](../blob/master/material/ros/VVV18-ROS.pdf)
+>- 🔨 [`tutorial_ros`](https://github.com/vvv-school/tutorial_ros)
 
 >### Evening talk
 >- ✨ ["_Sustainable Human-Centered Robots_"](../blob/master/material/evening-talks/luis-sentis.pdf) by [**Luis Sentis**](http://icub.org/winterschool/abstract-sentis.html#abstract).
@@ -37,22 +37,22 @@
 
 ### Robot Kinematics
 > Teachers: **U. Pattacini**; TA: _N. Genesio, B. Magyar_
->- 🔨 [Introduction to Robot Kinematics](../blob/master/material/kinematics/kinematics.pdf)
->- 📖 [`tutorial_inverse-kinematics`](https://github.com/vvv-school/tutorial_inverse-kinematics)
+>- 📖 [Introduction to Robot Kinematics](../blob/master/material/kinematics/kinematics.pdf)
+>- 🔨 [`tutorial_inverse-kinematics`](https://github.com/vvv-school/tutorial_inverse-kinematics)
 >- 🎖 [`assignment_inverse-kinematics`](https://github.com/vvv-school/assignment_inverse-kinematics)
->- 📖 [`tutorial_cartesian-interface`](https://github.com/vvv-school/tutorial_cartesian-interface)
->- 📖 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
+>- 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/tutorial_cartesian-interface)
+>- 🔨 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
 >- 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll)
 
 ## `Day 4` - Friday 09/02
 
 ### Robot Vision
 > Teachers: **A. Bernardino, V. Tikhanoff**; TA: _V. Vasco, B. Magyar, C. Fantacci_
->- 🔨 [Basics of Computer Vision part 1](../blob/master/material/vision/vvv18_Image_features.pdf)
->- 🔨 [Basics of Computer Vision part 2](../blob/master/material/vision/vvv2018.pdf)
->- 🔨 [Robot Vision Slides](../blob/master/material/vision/vvv18-robot-vision.pdf)
->- 📖 [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
->- 📖 [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
+>- 📖 [Basics of Computer Vision part 1](../blob/master/material/vision/vvv18_Image_features.pdf)
+>- 📖 [Basics of Computer Vision part 2](../blob/master/material/vision/vvv2018.pdf)
+>- 📖 [Robot Vision Slides](../blob/master/material/vision/vvv18-robot-vision.pdf)
+>- 🔨 [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
+>- 🔨 [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
 >- 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob)
 
 >### Evening talk
@@ -62,14 +62,14 @@
 
 ### Robot Dynamics
 > Teachers: **D. Pucci**; TA: _S. Traversaro, D. Ferigo_
->- 🔨 [From Point Mass to Floating Base Dynamics](../blob/master/material/dynamics/fromRigidBody2FloatingBaseDyn.pdf) 
->- 🔨 [Crash Course on Nonlinear Control for Robotics](../blob/master/material/dynamics/control.pdf)
->- 🔨 [YARP Motor Control for Dynamics](../blob/master/material/dynamics/yarp-motor-control-for-dynamics.pdf)
->- 🔨 [iDynTree](../blob/master/material/dynamics/idyntree.pdf)
->- 📖 [`tutorial_impedance`](https://github.com/vvv-school/tutorial_impedance-control)
+>- 📖 [From Point Mass to Floating Base Dynamics](../blob/master/material/dynamics/fromRigidBody2FloatingBaseDyn.pdf) 
+>- 📖 [Crash Course on Nonlinear Control for Robotics](../blob/master/material/dynamics/control.pdf)
+>- 📖 [YARP Motor Control for Dynamics](../blob/master/material/dynamics/yarp-motor-control-for-dynamics.pdf)
+>- 📖 [iDynTree](../blob/master/material/dynamics/idyntree.pdf)
+>- 🔨 [`tutorial_impedance`](https://github.com/vvv-school/tutorial_impedance-control)
 >- 🎖 [`assignment_computed-torque`](https://github.com/vvv-school/assignment_computed-torque)
->- 🔨 [WB-Toolbox](https://gitpitch.com/diegoferigo/presentations/master?p=VVV18#/)
->- 📖 [`tutorial_impedance-simulink`](https://github.com/vvv-school/tutorial_impedance-control)
+>- 📖 [WB-Toolbox](https://gitpitch.com/diegoferigo/presentations/master?p=VVV18#/)
+>- 🔨 [`tutorial_impedance-simulink`](https://github.com/vvv-school/tutorial_impedance-control)
 >- 🎖 [`assignment_computed-torque-simulink`](https://github.com/vvv-school/assignment_computed-torque-simulink)
 
 >### Evening talk
