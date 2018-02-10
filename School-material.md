@@ -56,14 +56,14 @@
 >- [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob) 🔨
 
 >### Evening talk
->- [From Point Mass to Floating Base Dynamics](../blob/master/material/dynamics/fromRigidBody2FloatingBaseDyn.pdf) 
->- [Crash Course on Nonlinear Control for Robotics](../blob/master/material/dynamics/control.pdf)
 >- ["_Humanoids capable of merging: a fundamental cognitive mechanism for meaning creation in the motoric, perceptual and language space_"](../blob/master/material/evening-talks/katerina-pastra.pdf) by [**Katerina Pastra**](http://icub.org/winterschool/abstract-pastra.html#abstract).
 
 ## `Day 5` - Saturday 10/02
 
 ### Robot Dynamics
 > Teachers: **D. Pucci**; TA: _S. Traversaro, D. Ferigo_
+>- [From Point Mass to Floating Base Dynamics](../blob/master/material/dynamics/fromRigidBody2FloatingBaseDyn.pdf) 
+>- [Crash Course on Nonlinear Control for Robotics](../blob/master/material/dynamics/control.pdf)
 
 >### Evening talk
 >- ["_Data Driven Robotics and Reinforcement Learning at DeepMind_"](../blob/master/material/evening-talks/francesco-nori.pdf) by [**Francesco Nori**](http://icub.org/winterschool/abstract-nori.html#abstract).
