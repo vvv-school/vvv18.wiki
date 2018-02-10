@@ -64,6 +64,7 @@
 > Teachers: **D. Pucci**; TA: _S. Traversaro, D. Ferigo_
 >- [From Point Mass to Floating Base Dynamics](../blob/master/material/dynamics/fromRigidBody2FloatingBaseDyn.pdf) 
 >- [Crash Course on Nonlinear Control for Robotics](../blob/master/material/dynamics/control.pdf)
+>- [WB-Toolbox](https://gitpitch.com/diegoferigo/presentations/master?p=VVV18#/)
 
 >### Evening talk
 >- ["_Data Driven Robotics and Reinforcement Learning at DeepMind_"](../blob/master/material/evening-talks/francesco-nori.pdf) by [**Francesco Nori**](http://icub.org/winterschool/abstract-nori.html#abstract).
