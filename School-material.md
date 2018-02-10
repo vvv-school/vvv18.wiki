@@ -23,7 +23,7 @@
 >- 💤 [Slides joint level motor control](../blob/master/material/yarp/vvv18-yarp-motor-control.pdf)
 >- 📖 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
 >- 📖 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
->- 🎖 [`assignment_motor-control`](https://github.com/vvv-school/assignment_motor-control) ☠️ 
+>- 🎖 [`assignment_motor-control`](https://github.com/vvv-school/assignment_motor-control)
 
 ### ROS
 > Teachers: **B. Magyar**; TA: _N. Genesio_
@@ -39,10 +39,10 @@
 > Teachers: **U. Pattacini**; TA: _N. Genesio, B. Magyar_
 >- 💤 [Introduction to Robot Kinematics](../blob/master/material/kinematics/kinematics.pdf)
 >- 📖 [`tutorial_inverse-kinematics`](https://github.com/vvv-school/tutorial_inverse-kinematics)
->- 🎖 [`assignment_inverse-kinematics`](https://github.com/vvv-school/assignment_inverse-kinematics) 🔨 
+>- 🎖 [`assignment_inverse-kinematics`](https://github.com/vvv-school/assignment_inverse-kinematics)
 >- 📖 [`tutorial_cartesian-interface`](https://github.com/vvv-school/tutorial_cartesian-interface)
 >- 📖 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
->- 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll) 🔨
+>- 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll)
 
 ## `Day 4` - Friday 09/02
 
@@ -53,7 +53,7 @@
 >- 💤 [Robot Vision Slides](../blob/master/material/vision/vvv18-robot-vision.pdf)
 >- 📖 [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
 >- 📖 [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
->- 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob) 🔨
+>- 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob)
 
 >### Evening talk
 >- ✨ ["_Humanoids capable of merging: a fundamental cognitive mechanism for meaning creation in the motoric, perceptual and language space_"](../blob/master/material/evening-talks/katerina-pastra.pdf) by [**Katerina Pastra**](http://icub.org/winterschool/abstract-pastra.html#abstract).
@@ -67,10 +67,10 @@
 >- 💤 [YARP Motor Control for Dynamics](../blob/master/material/dynamics/yarp-motor-control-for-dynamics.pdf)
 >- 💤 [iDynTree](../blob/master/material/dynamics/idyntree.pdf)
 >- 📖 [`tutorial_impedance`](https://github.com/vvv-school/tutorial_impedance-control)
->- 🎖 [`assignment_computed-torque`](https://github.com/vvv-school/assignment_computed-torque) 🔨
+>- 🎖 [`assignment_computed-torque`](https://github.com/vvv-school/assignment_computed-torque)
 >- 💤 [WB-Toolbox](https://gitpitch.com/diegoferigo/presentations/master?p=VVV18#/)
 >- 📖 [`tutorial_impedance-simulink`](https://github.com/vvv-school/tutorial_impedance-control)
->- 🎖 [`assignment_computed-torque-simulink`](https://github.com/vvv-school/assignment_computed-torque-simulink) 🔨
+>- 🎖 [`assignment_computed-torque-simulink`](https://github.com/vvv-school/assignment_computed-torque-simulink)
 
 >### Evening talk
 >- ✨ ["_Data Driven Robotics and Reinforcement Learning at DeepMind_"](../blob/master/material/evening-talks/francesco-nori.pdf) by [**Francesco Nori**](http://icub.org/winterschool/abstract-nori.html#abstract).
