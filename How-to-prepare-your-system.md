@@ -163,6 +163,8 @@ export PATH=/usr/lib/ccache:${PATH}
 export ROBOT_CODE=~/robot-code
 export ROBOT_INSTALL=~/robot-install
 
+export YARP_ROBOT_NAME="iCubGazeboV2_5"
+
 # ros
 source /opt/ros/kinetic/setup.bash
 
@@ -185,6 +187,7 @@ export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share
 
 # matlab
 export PATH=$PATH:/usr/local/MATLAB/R2017b/bin
+alias matlab='LD_PRELOAD=/usr/lib/x86_64-linux-gnu/libstdc++.so.6 matlab'
 export MATLABPATH=${ROBOT_INSTALL}/mex:${ROBOT_INSTALL}/share/WB-Toolbox:${ROBOT_INSTALL}/share/WB-Toolbox/images
 
 export PATH=${PATH}:${ROBOT_INSTALL}/bin
