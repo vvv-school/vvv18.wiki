@@ -6,7 +6,7 @@ You will find below all the material used during the courses, organized day by d
 
 >### Git Basics
 > Teachers: **U. Pattacini**
->- 📖 [Crash course](../blob/master/material/git/git.pdf)
+>- 📖 [Git crash course](../blob/master/material/git/git.pdf)
 >- 🎖 [`assignment_git`](https://github.com/vvv-school/assignment_git)
 
 >### YARP
