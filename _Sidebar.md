@@ -7,4 +7,5 @@
 - 🤖 [**Robot booking**](Robot-booking)
 - 🖥 [**Physical machine with Gazebo**](Physical-machine-with-Gazebo)
 ### AOB
+- 🍕 [**Social dinner**](Social-dinner)
 - 😜 [**"Fun" zone**](Fun-zone)
