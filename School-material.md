@@ -84,7 +84,7 @@ You will find below all the material used during the courses, organized day by d
 
 ### Event Based Vision
 > Teachers: **C. Bartolozzi, A. Glover**; TA: _V. Vasco, C. Fantacci_
->- 📖 [Event-Driven Sensing and Processing for Humanoid Robots](../blob/master/material/event-driven/vvv2018_eventDriven.pdf)
+>- 📖 [Event-Driven Sensing and Processing for Humanoid Robots](../blob/master/material/event-based-vision/vvv2018_eventDriven.pdf)
 >- 🔨 [`tutorial_event-driven-framework`](https://github.com/vvv-school/tutorial_event-driven-framework)
 >- 🔨 [`tutorial_event-handling`](https://github.com/vvv-school/tutorial_event-handling)
 >- 🎖 [`assignment_event-saccadic-suppression`](https://github.com/vvv-school/assignment_event-saccadic-suppression)
