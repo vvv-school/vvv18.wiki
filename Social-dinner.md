@@ -38,3 +38,4 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[ ] Arren Glover </li></ul> | - |
 | <ul><li>[ ] Daniele Pucci </li></ul> | - |
 | <ul><li>[x] Nicolò Genesio </li></ul> | - |
+| <ul><li>[x] Claudio Fantacci </li></ul> | - |
