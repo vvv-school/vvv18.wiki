@@ -20,7 +20,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[ ] Chunjiang Fu </li></ul> | - |
 | <ul><li>[ ] Juan Miguel </li></ul> | - |
 | <ul><li>[ ] Urbano Miguel Nunes </li></ul> | - |
-| <ul><li>[ ] Samuele Vinanzi </li></ul> | - |
+| <ul><li>[x] Samuele Vinanzi </li></ul> | No cheese |
 | <ul><li>[ ] Abbas Sidaoui </li></ul> | - |
 | <ul><li>[ ] Raed Bsili </li></ul> | - |
 | <ul><li>[ ] Marco Monforte </li></ul> | - |
