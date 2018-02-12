@@ -13,7 +13,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[ ] Katleen Blanchet </li></ul> | - |
 | <ul><li>[😸] Remi Cambuzat </li></ul> | - |
 | <ul><li>[ ] Gonzalez Jonas </li></ul> | - |
-| <ul><li>[ ] Anqing Duan </li></ul> | - |
+| <ul><li>[x] Anqing Duan </li></ul> | - |
 | <ul><li>[x] Èric Pairet Artau </li></ul> | - |
 | <ul><li>[ ] Jacopo Talamini </li></ul> | - |
 | <ul><li>[ ] Francesca Palermo </li></ul> | - |
