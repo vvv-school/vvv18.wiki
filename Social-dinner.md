@@ -11,7 +11,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[ ] Omar Samir Mohammed </li></ul> | - |
 | <ul><li>[ ] Mohammad Thabet </li></ul> | - |
 | <ul><li>[ ] Katleen Blanchet </li></ul> | - |
-| <ul><li>[ ] Remi Cambuzat </li></ul> | - |
+| <ul><li>[😸] Remi Cambuzat </li></ul> | - |
 | <ul><li>[ ] Gonzalez Jonas </li></ul> | - |
 | <ul><li>[ ] Anqing Duan </li></ul> | - |
 | <ul><li>[ ] Èric Pairet Artau </li></ul> | - |
