@@ -102,7 +102,7 @@ You will find below all the material used during the courses, organized day by d
 
 ### Group Work
 > TA: _S. Traversaro, D. Ferigo, G. Pasquale_
-- 👥 [**Team contest**](Team-contest)
+- 👥 [**Team contest**](Team-contest) as final assignment on the 🤖
 
 >### Evening talk
 >- ["_Bridging the Chasm - how to do your innovation more efficiently than I did_"](../blob/master/material/evening-talks/rich-walker.pdf) by [**Rich Walker**](http://icub.org/winterschool/abstract-walker.html#abstract).
@@ -111,4 +111,5 @@ You will find below all the material used during the courses, organized day by d
 
 ### Group Work
 > TA: _S. Traversaro, D. Ferigo, G. Pasquale_
-- 👥 [**Team contest**](Team-contest)
+- 👥 [**Team contest**](Team-contest) as final assignment on the 🤖
+- 🍕 [**Social dinner**](Social-dinner)
