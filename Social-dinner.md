@@ -32,7 +32,7 @@ Please tick in your name if you plan to attend (no dinner will be offered at the
 | <ul><li>[ ] Juan David Muñoz </li></ul> | - |
 | <ul><li>[ ] Elisa Donati </li></ul> | - |
 | <ul><li>[ ] Lorenzo Natale </li></ul> | - |
-| <ul><li>[ ] Ugo Pattacini </li></ul> | - |
+| <ul><li>[x] Ugo Pattacini </li></ul> | - |
 | <ul><li>[ ] Vadim Tikhanoff </li></ul> | - |
 | <ul><li>[ ] Chiara Bartolozzi </li></ul> | - |
 | <ul><li>[ ] Arren Glover </li></ul> | - |
