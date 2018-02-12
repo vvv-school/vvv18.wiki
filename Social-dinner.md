@@ -4,14 +4,14 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 
 | Name | Notes |
 | :--- | :---: |
-| <ul><li>[x ] Atabak Dehban </li></ul> | - |
+| <ul><li>[x] Atabak Dehban </li></ul> | - |
 | <ul><li>[ ] Pauline Chevalier </li></ul> | - |
 | <ul><li>[ ] Prashanth Ramadoss </li></ul> | - |
 | <ul><li>[ ] Vinayak Jagtap </li></ul> | - |
 | <ul><li>[ ] Omar Samir Mohammed </li></ul> | - |
 | <ul><li>[ ] Mohammad Thabet </li></ul> | - |
 | <ul><li>[ ] Katleen Blanchet </li></ul> | - |
-| <ul><li>[😸] Remi Cambuzat </li></ul> | - |
+| <ul><li>[x] Remi Cambuzat </li></ul> | - |
 | <ul><li>[ ] Gonzalez Jonas </li></ul> | - |
 | <ul><li>[x] Anqing Duan </li></ul> | - |
 | <ul><li>[x] Èric Pairet Artau </li></ul> | - |
