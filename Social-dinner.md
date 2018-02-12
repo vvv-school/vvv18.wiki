@@ -4,7 +4,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 
 | Name | Notes |
 | :--- | :---: |
-| <ul><li>[ ] Atabak Dehban </li></ul> | - |
+| <ul><li>[x ] Atabak Dehban </li></ul> | - |
 | <ul><li>[ ] Pauline Chevalier </li></ul> | - |
 | <ul><li>[ ] Prashanth Ramadoss </li></ul> | - |
 | <ul><li>[ ] Vinayak Jagtap </li></ul> | - |
@@ -21,7 +21,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[ ] Juan Miguel </li></ul> | - |
 | <ul><li>[ ] Urbano Miguel Nunes </li></ul> | - |
 | <ul><li>[x] Samuele Vinanzi </li></ul> | No cheese |
-| <ul><li>[x] Abbas Sidaoui </li></ul> | - |
+| <ul><li>[x ] Abbas Sidaoui </li></ul> | - |
 | <ul><li>[ ] Raed Bsili </li></ul> | - |
 | <ul><li>[ ] Marco Monforte </li></ul> | - |
 | <ul><li>[ ] Noel Maalouf </li></ul> | - |
