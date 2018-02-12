@@ -1,0 +1,36 @@
+Dear [**@vvv-school/vvv18-students**](https://github.com/orgs/vvv-school/teams/vvv18-students), after several days of hard work :muscle: you reached the final frontier :boom::star2:
+
+As a final task, we would like you to develop a **complete demo to run on the robot** that requires reusing all the components you have studied at the VVV18 school, regarding **Kinematics**, **Dynamics**, **Computer Vision** and/or **Event Based Vision**, **Machine Learning**.
+
+You will be working in **3 teams** that will compete to win the first prize for the most awesome and effective demo. 
+
+:video_game: Let's start the competition :video_game:
+
+## Demo Requirements
+...
+
+
+## Team Leaders
+- :wolf::bear::tiger: Three team leaders will be identified resorting to the [**final ranking**](../blob/master/final-gradebook.md). With more than three possible candidates, we will proceed with **drawing**.
+- :point_right: The team leaders have to **choose the color :blue_book::green_book::orange_book: and the members :busts_in_silhouette:** of their team. The selection will take place according to the ranking and/or the drawing order, _one member per team at time_.
+- :sparkles: Team leaders are also _GitHub team maintainers_ with these [**permissions**](https://help.github.com/articles/giving-team-maintainer-permissions-to-an-organization-member).
+In particular, they will start the activities by [adding their members to the team](https://help.github.com/articles/adding-organization-members-to-a-team).
+- :construction_worker: They have to **coordinate the team tasks** with the help of their assistants.
+- :chart_with_upwards_trend: They have to **present the final demo** the last day, with a brief talk, on behalf of the team.
+
+:warning: Don't worry, leaders can delegate these activities to other team members :wink:
+
+## Teams
+- :blue_book: :busts_in_silhouette: [**@vvv-school/vvv18-team-blue**](https://github.com/orgs/vvv-school/teams/vvv18-team-blue)
+- :green_book: :busts_in_silhouette: [**@vvv-school/vvv18-team-green**](https://github.com/orgs/vvv-school/teams/vvv18-team-green)
+- :orange_book: :busts_in_silhouette: [**@vvv-school/vvv18-team-orange**](https://github.com/orgs/vvv-school/teams/vvv18-team-orange)
+
+## Repositories
+Each team has _write access_ to its own **private** repository :lock: (no way to steal competitors' technology then :smirk:):
+- :blue_book: :computer: [**vvv-school/vvv18-demo-team-blue**](https://github.com/vvv-school/vvv18-demo-team-blue)
+- :green_book: :computer: [**vvv-school/vvv18-demo-team-green**](https://github.com/vvv-school/vvv18-demo-team-green)
+- :orange_book: :computer: [**vvv-school/vvv18-demo-team-orange**](https://github.com/vvv-school/vvv18-demo-team-orange)
+
+:warning: Please, use your team repository to collect the whole amount of work you are going to produce in terms of _code_, _documentation_, _issues_, _wiki_, _diagrams_, _discussions_, _website front-end_...
+
+At the end of the contest, the repositories will be made public 🔓:globe_with_meridians:
