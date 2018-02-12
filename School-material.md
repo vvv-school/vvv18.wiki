@@ -84,6 +84,10 @@ You will find below all the material used during the courses, organized day by d
 
 ### Event Based Vision
 > Teachers: **C. Bartolozzi, A. Glover**; TA: _V. Vasco, C. Fantacci_
+>- 🔨 [`tutorial_event-driven-framework`](https://github.com/vvv-school/tutorial_event-driven-framework)
+>- 🔨 [`tutorial_event-handling`](https://github.com/vvv-school/tutorial_event-handling)
+>- 🎖 [`assignment_event-saccadic-suppression`](https://github.com/vvv-school/assignment_event-saccadic-suppression)
+>- 🎖 [`assignment_event-spiking-attention`](https://github.com/vvv-school/assignment_event-spiking-attention)
 
 >### Evening talk
 >- ✨ ["_3D object modelling, recognition and tracking with an application to action learning_"](../blob/master/material/evening-talks/michael-zillich.pdf) by [**Michael Zillich**](http://icub.org/winterschool/abstract-zillich.html#abstract).
