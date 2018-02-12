@@ -1,6 +1,6 @@
 The Social Dinner will be at [**Ristorante La Darsena**](https://www.google.it/maps/place/La+Darsena/@44.3358157,9.2141819,17z/data=!3m1!4b1!4m5!3m4!1s0x12d4a0230c3607ef:0xfd291eb596ca6d33!8m2!3d44.3358157!4d9.2163706) on **Thursday 15th @ 8pm**.
 
-Please tick in your name if you plan to attend (no dinner will be offered at the hotel) and add a note for special dietary needs.
+Please edit this page and tick in your name if you plan to attend (no dinner will be offered at the hotel) and add a note for special dietary needs.
 
 | Name | Notes |
 | :--- | :---: |
