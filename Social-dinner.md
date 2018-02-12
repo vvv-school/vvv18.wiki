@@ -1,0 +1,39 @@
+The Social Dinner will be at [**Ristorante La Darsena**](https://www.google.it/maps/place/La+Darsena/@44.3358157,9.2141819,17z/data=!3m1!4b1!4m5!3m4!1s0x12d4a0230c3607ef:0xfd291eb596ca6d33!8m2!3d44.3358157!4d9.2163706) on Thursday 15th @ 8pm.
+
+Please tick in your name if you plan to attend (no dinner will be offered at the hotel) and add a note for special dietary needs.
+
+| Name | Notes |
+| :--- | :---: |
+| <ul><li>[ ] Atabak Dehban </li></ul> | - |
+| <ul><li>[ ] Pauline Chevalier </li></ul> | - |
+| <ul><li>[ ] Prashanth Ramadoss </li></ul> | - |
+| <ul><li>[ ] Vinayak Jagtap </li></ul> | - |
+| <ul><li>[ ] Omar Samir Mohammed </li></ul> | - |
+| <ul><li>[ ] Mohammad Thabet </li></ul> | - |
+| <ul><li>[ ] Katleen Blanchet </li></ul> | - |
+| <ul><li>[ ] Remi Cambuzat </li></ul> | - |
+| <ul><li>[ ] Gonzalez Jonas </li></ul> | - |
+| <ul><li>[ ] Anqing Duan </li></ul> | - |
+| <ul><li>[ ] Èric Pairet Artau </li></ul> | - |
+| <ul><li>[ ] Jacopo Talamini </li></ul> | - |
+| <ul><li>[ ] Francesca Palermo </li></ul> | - |
+| <ul><li>[ ] Chunjiang Fu </li></ul> | - |
+| <ul><li>[ ] Juan Miguel </li></ul> | - |
+| <ul><li>[ ] Urbano Miguel Nunes </li></ul> | - |
+| <ul><li>[ ] Samuele Vinanzi </li></ul> | - |
+| <ul><li>[ ] Abbas Sidaoui </li></ul> | - |
+| <ul><li>[ ] Raed Bsili </li></ul> | - |
+| <ul><li>[ ] Marco Monforte </li></ul> | - |
+| <ul><li>[ ] Noel Maalouf </li></ul> | - |
+| <ul><li>[ ] Ugo Vollhardt </li></ul> | - |
+| <ul><li>[ ] Fabrizio Bottarel </li></ul> | - |
+| <ul><li>[ ] Nikos Mavrakis </li></ul> | - |
+| <ul><li>[ ] Mihai Andries </li></ul> | - |
+| <ul><li>[ ] Juan David Muñoz </li></ul> | - |
+| <ul><li>[ ] Elisa Donati </li></ul> | - |
+| <ul><li>[ ] Lorenzo Natale </li></ul> | - |
+| <ul><li>[ ] Ugo Pattacini </li></ul> | - |
+| <ul><li>[ ] Vadim Tikhanoff </li></ul> | - |
+| <ul><li>[ ] Chiara Bartolozzi </li></ul> | - |
+| <ul><li>[ ] Arren Glover </li></ul> | - |
+| <ul><li>[ ] Daniele Pucci </li></ul> | - |
