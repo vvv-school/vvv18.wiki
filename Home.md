@@ -11,5 +11,6 @@
 - 🤖 [**Robot booking**](Robot-booking)
 - 🖥 [**Physical machine with Gazebo**](Physical-machine-with-Gazebo)
 ### AOB
+- 📷 [**Group picture**](Group-picture)
 - 🍕 [**Social dinner**](Social-dinner)
 - 😜 [**"Fun" zone**](Fun-zone)
