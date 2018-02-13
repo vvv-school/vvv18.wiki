@@ -7,7 +7,18 @@ You will be working in **3 teams** that will compete to win the first prize for 
 :video_game: Let's start the competition :video_game:
 
 ## Demo Requirements
-...
+The project should include most of the topics that you have studied during your days @ the winter-school.
+As a shared topic, we chose to have an interactive recycling scenario where i) the user would show an object to the robot, ii) the robot classifies it and points to the correct recycle bin, iii) then depending on the object, does a high-five or low-five behaviour. 
+
+- Vision: segment object in scene. Here you can use either the assignment from the Vision day (Black iCub) or the one from the event-driven day (Purple iCub)
+- Object classification: classify object provided by the user
+- Kinematics: point to its correct recycle bin.  
+- Dynamics: use torque control (Purple iCub) or impedance control (Black iCub) to produce the following two behaviours:
+  * low-five
+  * high-five
+- Create various behaviours for correctness of results.
+
+
 
 
 ## Team Leaders
