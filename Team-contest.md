@@ -8,7 +8,7 @@ You will be working in **3 teams** that will compete to win the first prize for 
 
 ## Demo Requirements
 The project should include most of the topics that you have studied during your days @ the winter-school.
-As a shared topic, we chose to have an interactive recycling scenario where i) the user would show two objects to the robot and a request to indicate the one required is done (either spoken Vadim will help or via rpc), ii) the robot classifies them and points to the correct object, iii) to get the feedback from the user, the robot does a high-five or low-five behaviour. If the user taps correctly, the answer the robot gave was correct, otherwise the answer was incorrect. At this stage the robot could manifest some behaviour to simulate happiness or sadness. 
+As a shared topic, we chose to have an interactive recycling scenario where i) the user shows two objects to the robot and asks him to indicate one (this can be done either by spoken command - Vadim will help - or simply via rpc), ii) the robot classifies them and points to the correct object, iii) in order to get the feedback from the user, the robot performs a high-five or low-five gesture. If the user taps correctly, the answer the robot gave was correct, otherwise the answer was incorrect. At this stage the robot could manifest some behaviour to simulate happiness or sadness. 
 
 - Vision: segment object in scene. Here you can use either the assignment from the Vision day (Black iCub) or the one from the event-driven day (Purple iCub)
 - Object classification: classify object provided by the user
