@@ -53,6 +53,6 @@ We have made available a [**booking system**](Robot-booking) where teams can res
 ## Evaluation Criteria
 In descending priority order:
 
-1. How **the 🤖 behaves** (e.g. efficiency, stability, robustness) on the whole in response to mentors' inputs.
+1. How **the 🤖 behaves** (e.g. efficiency, stability, robustness, number of behaviors) on the whole in response to teachers' inputs.
 1. How the repository is organized in terms of **code** and **documentation**.
 1. Possibly, teachers will [**review your team's code**](https://help.github.com/articles/about-pull-request-reviews).
