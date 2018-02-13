@@ -5,7 +5,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | Name | Notes |
 | :--- | :---: |
 | <ul><li>[x] Atabak Dehban </li></ul> | - |
-| <ul><li>[ ] Pauline Chevalier </li></ul> | - |
+| <ul><li>[x] Pauline Chevalier </li></ul> | - |
 | <ul><li>[x] Prashanth Ramadoss </li></ul> | - |
 | <ul><li>[ ] Vinayak Jagtap </li></ul> | - |
 | <ul><li>[ ] Omar Samir Mohammed </li></ul> | - |
