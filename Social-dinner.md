@@ -36,7 +36,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[x] Vadim Tikhanoff </li></ul> | - |
 | <ul><li>[ ] Chiara Bartolozzi </li></ul> | - |
 | <ul><li>[ ] Arren Glover </li></ul> | - |
-| <ul><li>[ ] Daniele Pucci </li></ul> | - |
+| <ul><li>[x] Daniele Pucci </li></ul> | - |
 | <ul><li>[x] Nicolò Genesio </li></ul> | - |
 | <ul><li>[x] Claudio Fantacci </li></ul> | - |
 | <ul><li>[ ] Silvio Traversaro </li></ul> | - |
