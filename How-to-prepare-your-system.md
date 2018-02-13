@@ -3,6 +3,9 @@ This guide walks you through the steps required to prepare our Ubuntu VM used fo
 ## Install dependencies
 
 ```sh
+# Update the local database
+$ sudo apt update
+
 # Essentials
 $ sudo apt install build-essential
 $ sudo apt install git
