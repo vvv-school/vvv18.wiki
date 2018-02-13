@@ -42,3 +42,4 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[ ] Silvio Traversaro </li></ul> | - |
 | <ul><li>[x] Elisa Maiettini </li></ul> | - |
 | <ul><li>[x] Giulia Pasquale </li></ul> | - |
+| <ul><li>[x] Diego Ferigo </li></ul> | - |
