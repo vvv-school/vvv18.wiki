@@ -101,8 +101,7 @@ You will find below all the material used during the courses, organized day by d
 >- 📖 [Hands on session slides](../blob/master/material/machine-learning/deep-learning-lab-material.pdf)
 >- 🔨 [`tutorial_dl-tuning`](https://github.com/vvv-school/tutorial_dl-tuning)
 >- 🎖 [`assignment_dl-tuning`](https://github.com/vvv-school/assignment_dl-tuning)
->- 🔨 [`tutorial_dl-deploymet`](https://github.com/vvv-school/tutorial_dl-deployment)
-
+>- 🔨 [`tutorial_dl-deployment`](https://github.com/vvv-school/tutorial_dl-deployment)
 
 ## `Day 9` - Wednesday 14/02
 
