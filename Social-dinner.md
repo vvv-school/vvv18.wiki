@@ -17,7 +17,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[x] Èric Pairet Artau </li></ul> | - |
 | <ul><li>[ ] Jacopo Talamini </li></ul> | - |
 | <ul><li>[ ] Francesca Palermo </li></ul> | - |
-| <ul><li>[ ] Chunjiang Fu </li></ul> | - |
+| <ul><li>[x] Chunjiang Fu </li></ul> | - |
 | <ul><li>[x] Juan Miguel </li></ul> | - |
 | <ul><li>[ ] Urbano Miguel Nunes </li></ul> | - |
 | <ul><li>[x] Samuele Vinanzi </li></ul> | No cheese |
