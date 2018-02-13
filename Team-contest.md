@@ -14,10 +14,10 @@ As a shared topic, we chose to have an interactive scenario where:
 1. In order to get the feedback from the user, the robot performs a high-five or low-five gesture. If the user taps correctly, the answer the robot gave was correct, otherwise the answer was incorrect. At this stage, the robot could manifest some behavior to simulate happiness or sadness. 
 
 To implement this scenario you can recruit:
-- Vision: segment object in the scene. Here you can use either the assignment from the Vision day (Black iCub) or the one from the event-driven day (Purple iCub)
-- Object classification: classify object provided by the user
-- Kinematics: point to the correct object.  
-- Dynamics: use torque control (Purple iCub) or impedance control (Black iCub) or even only force estimation to produce the following two behaviors:
+- **Vision**: segment object in the scene. Here you can use either the assignment from the Vision day (Black iCub) or the one from the event-driven day (Purple iCub)
+- **Object classification**: classify object provided by the user
+- **Kinematics**: point to the correct object.  
+- **Dynamics**: use torque control (Purple iCub) or impedance control (Black iCub) or even only force estimation to produce the following two behaviors:
   * low-five
   * high-five
 - Create various behaviors for the correctness of results.
