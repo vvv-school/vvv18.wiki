@@ -17,11 +17,7 @@ To implement this scenario you can recruit:
 - **Vision**: segment object in the scene. Here you can use either the assignment from the Vision day (Black iCub) or the one from the event-driven day (Purple iCub)
 - **Object classification**: classify object provided by the user
 - **Kinematics**: point to the correct object.  
-- **Dynamics**: use torque control (Purple iCub) or impedance control (Black iCub) or even only force estimation to produce the following two behaviors:
-  * low-five
-  * high-five
-
-The low-five and high-five do not need to be dynamical, it is enough if the robot goes to a predefined position. Use the dynamic libraries to compute the external force and detect the direction in which the user "taps" the robot.
+- **Dynamics**: produce a low-five and/or high-five and estimate the force the user applies to the hand. The low-five and high-five do not need to be dynamical: it is sufficient if the robot goes to a predefined position. Use the dynamic libraries to compute the external force and detect the direction in which the user "taps" the robot.
 - Create various behaviors for the correctness of results.
 
 ## Team Leaders
