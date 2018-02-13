@@ -23,7 +23,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[x] Samuele Vinanzi </li></ul> | No cheese |
 | <ul><li>[x] Abbas Sidaoui </li></ul> | - |
 | <ul><li>[ ] Raed Bsili </li></ul> | - |
-| <ul><li>[ ] Marco Monforte </li></ul> | - |
+| <ul><li>[x] Marco Monforte </li></ul> | - |
 | <ul><li>[x] Noel Maalouf </li></ul> | - |
 | <ul><li>[ ] Ugo Vollhardt </li></ul> | - |
 | <ul><li>[ ] Fabrizio Bottarel </li></ul> | - |
