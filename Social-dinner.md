@@ -4,6 +4,8 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 
 | Name | Notes |
 | :--- | :---: |
+| <ul><li>[ ] Elisa Maiettini </li></ul> | - |
+| <ul><li>[ ] Giulia Pasquale </li></ul> | - |
 | <ul><li>[x] Atabak Dehban </li></ul> | - |
 | <ul><li>[ ] Pauline Chevalier </li></ul> | - |
 | <ul><li>[x] Prashanth Ramadoss </li></ul> | - |
@@ -40,5 +42,3 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[x] Nicolò Genesio </li></ul> | - |
 | <ul><li>[x] Claudio Fantacci </li></ul> | - |
 | <ul><li>[ ] Silvio Traversaro </li></ul> | - |
-| <ul><li>[ ] Elisa Maiettini </li></ul> | - |
-| <ul><li>[ ] Giulia Pasquale </li></ul> | - |
