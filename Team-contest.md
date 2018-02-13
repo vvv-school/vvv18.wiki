@@ -34,3 +34,13 @@ Each team has _write access_ to its own **private** repository :lock: (no way to
 :warning: Please, use your team repository to collect the whole amount of work you are going to produce in terms of _code_, _documentation_, _issues_, _wiki_, _diagrams_, _discussions_, _website front-end_...
 
 At the end of the contest, the repositories will be made public 🔓:globe_with_meridians:
+
+## Booking system
+We have made available a [**booking system**](Robot-booking) where teams can reserve time slots to test their code on the 🤖
+
+## Evaluation Criteria
+In descending priority order:
+
+1. How **the 🤖 behaves** (e.g. efficiency, stability, robustness) on the whole in response to mentors' inputs.
+1. How the repository is organized in terms of **code** and **documentation**.
+1. Possibly, teachers will [**review your team's code**](https://help.github.com/articles/about-pull-request-reviews).
