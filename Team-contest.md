@@ -20,6 +20,7 @@ To implement this scenario you can recruit:
 - **Dynamics**: use torque control (Purple iCub) or impedance control (Black iCub) or even only force estimation to produce the following two behaviors:
   * low-five
   * high-five
+
 The low-five and high-five do not need to be dynamical, it is enough if the robot goes to a predefined position. Use the dynamic libraries to compute the external force and detect the direction in which the user "taps" the robot.
 - Create various behaviors for the correctness of results.
 
