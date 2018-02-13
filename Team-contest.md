@@ -11,7 +11,7 @@ The project should include most of the topics that you have studied during your 
 As a shared topic, we chose to have an interactive scenario where:
 1. The user shows two objects to the robot and asks him to indicate one (this can be done either by spoken command - [Vadim](https://github.com/vtikha) will help - or simply via RPC).
 1. The robot classifies them and points to the correct object.
-1. In order to get the feedback from the user, the robot performs a high-five or low-five gesture. The user should evaluate the reply given by the robot. If the answer was correct it tabs the hand of the robot correctly (on the plam), otherwise it touches the hand in another direction (the back or the side). At this point, the robot manifests some behavior to simulate happiness or sadness. 
+1. In order to get the feedback from the user, the robot performs a high-five or low-five gesture. The user should evaluate the reply given by the robot. If the answer was correct he taps the hand of the robot correctly (on the plam), otherwise he touches the hand in another direction (the back or the side). At this point, the robot manifests some behavior to simulate happiness or sadness. 
 
 To implement this scenario you can recruit:
 - **Vision**: segment object in the scene. Here you can use either the assignment from the Vision day (Black iCub) or the one from the event-driven day (Purple iCub)
