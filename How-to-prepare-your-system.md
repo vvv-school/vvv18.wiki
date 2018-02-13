@@ -4,58 +4,62 @@ This guide walks you through the steps required to prepare our Ubuntu VM used fo
 
 ```sh
 # Essentials
-$ sudo apt-get install build-essential
-$ sudo apt-get install git
-$ sudo apt-get install cmake
-$ sudo apt-get install cmake-curses-gui
-$ sudo apt-get install libedit-dev
+$ sudo apt install build-essential
+$ sudo apt install git
+$ sudo apt install cmake
+$ sudo apt install cmake-curses-gui
+$ sudo apt install libedit-dev
 
 # YARP related dependencies
 $ sudo sh -c 'echo "deb http://www.icub.org/ubuntu `lsb_release -cs` contrib/science" > /etc/apt/sources.list.d/icub.list'
 $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 57A5ACB6110576A6
-$ sudo apt-get update
-$ sudo apt-get install icub-common
+$ sudo apt update
+$ sudo apt install icub-common
 
 # ROS installation steps
 $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/ros-latest.list'
 $ sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
-$ sudo apt-get update
-$ sudo apt-get install ros-kinetic-desktop-full python-wstool
+$ sudo apt update
+$ sudo apt install ros-kinetic-desktop-full python-wstool
 $ sudo rosdep init
 $ rosdep update
 
 # MoveIt! installation steps
-$ sudo apt-get install ros-kinetic-moveit
+$ sudo apt install ros-kinetic-moveit
 
-# Caffe dependencies (cpu only installation). If you require CUDA, please install CUDA 8.0 & cuDNN beforehand.
+# Caffe dependencies (cpu only installation)
+# If you require CUDA, please install CUDA 8.0 & cuDNN beforehand
 # OpenBLAS
-$ sudo apt-get install libopenblas-dev
+$ sudo apt install libopenblas-dev
 # boost
-$ sudo apt-get install libboost-all-dev
+$ sudo apt install libboost-all-dev
 # Google Protobuf Buffers C++
-$ sudo apt-get install libprotobuf-dev protobuf-compiler
+$ sudo apt install libprotobuf-dev protobuf-compiler
 # Google Logging
-$ sudo apt-get install libgoogle-glog-dev
+$ sudo apt install libgoogle-glog-dev
 # Google Flags
-$ sudo apt-get install libgflags-dev
+$ sudo apt install libgflags-dev
 # LevelDB
-$ sudo apt-get install libleveldb-dev
+$ sudo apt install libleveldb-dev
 # HDF5
-$ sudo apt-get install libhdf5-serial-dev
+$ sudo apt install libhdf5-serial-dev
 # LMDB
-$ sudo apt-get install liblmdb-dev
-# snappy:
-$ sudo apt-get install libsnappy-dev
-# yaml python parser:
-$ sudo apt-get install python-yaml
+$ sudo apt install liblmdb-dev
+# snappy
+$ sudo apt install libsnappy-dev
+# yaml python parser
+$ sudo apt install python-yaml
 # gnuplot for the deep learning lab
-$ sudo apt-get install gnuplot
+$ sudo apt install gnuplot
+# access dict values as attributes
+$ sudo apt install python-pip
+$ pip install easydict
 ```
 
 **Note** `ros-desktop` package should have installed also the Gazebo simulator. If this is not the case, please install also the following package
 
 ```sh
-$ sudo apt-get install gazebo7 libgazebo7-dev
+$ sudo apt install gazebo7 libgazebo7-dev
 ```
 
 ## Install ROS packages for the TIAGo robot from sources
@@ -109,7 +113,7 @@ $ rostopic list
 In case `rosdep` gives `dpkg-query` errors, you can install the dependencies with the following command:
 
 ```sh
-$ sudo apt-get install ros-kinetic-joint-state-controller ros-kinetic-controller-manager ros-kinetic-moveit-simple-controller-manager ros-kinetic-moveit-ros-move-group ros-kinetic-imu-sensor-controller  ros-kinetic-joy ros-kinetic-joy-teleop  ros-kinetic-twist-mux ros-kinetic-position-controllers ros-kinetic-moveit-ros-visualization  ros-kinetic-moveit-planners-ompl ros-kinetic-joint-trajectory-controller ros-kinetic-diff-drive-controller
+$ sudo apt install ros-kinetic-joint-state-controller ros-kinetic-controller-manager ros-kinetic-moveit-simple-controller-manager ros-kinetic-moveit-ros-move-group ros-kinetic-imu-sensor-controller  ros-kinetic-joy ros-kinetic-joy-teleop  ros-kinetic-twist-mux ros-kinetic-position-controllers ros-kinetic-moveit-ros-visualization  ros-kinetic-moveit-planners-ompl ros-kinetic-joint-trajectory-controller ros-kinetic-diff-drive-controller
 ```
 
 ## Matlab/Simulink
@@ -366,8 +370,6 @@ $ cmake .. \
         -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL
 $ make install
 ```
-
-
 
 ### Install `icub-models`
 
