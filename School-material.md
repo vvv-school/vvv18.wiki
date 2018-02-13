@@ -97,8 +97,8 @@ You will find below all the material used during the courses, organized day by d
 
 ### Machine Learning & Deep Learning
 > Teachers: **F. Anselmi**; TA: _G. Pasquale, E. Maiettini_
->- 📖 [Machine Learning slides](../blob/master/material/vision/DL.pdf)
->- 📖 [Hands on session slides](../blob/master/material/vision/deep-learning-lab-material.pdf)
+>- 📖 [Machine Learning slides](../blob/master/material/machine-learning/DL.pdf)
+>- 📖 [Hands on session slides](../blob/master/material/machine-learning/deep-learning-lab-material.pdf)
 >- 🔨 [`tutorial_dl-tuning`](https://github.com/vvv-school/tutorial_dl-tuning)
 >- 🔨 [`assignment_dl-tuning`](https://github.com/vvv-school/assignment_dl-tuning)
 >- 🔨 [`tutorial_dl-deploymet`](https://github.com/vvv-school/tutorial_dl-deployment)
