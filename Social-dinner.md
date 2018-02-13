@@ -25,7 +25,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[ ] Raed Bsili </li></ul> | - |
 | <ul><li>[x] Marco Monforte </li></ul> | - |
 | <ul><li>[x] Noel Maalouf </li></ul> | - |
-| <ul><li>[ ] Ugo Vollhardt </li></ul> | - |
+| <ul><li>[x] Ugo Vollhardt </li></ul> | - |
 | <ul><li>[ ] Fabrizio Bottarel </li></ul> | - |
 | <ul><li>[x] Nikos Mavrakis </li></ul> | - |
 | <ul><li>[x] Mihai Andries </li></ul> | - |
