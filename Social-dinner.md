@@ -7,7 +7,7 @@ Please edit this page and tick in your name if you plan to attend (no dinner wil
 | <ul><li>[x] Atabak Dehban </li></ul> | - |
 | <ul><li>[x] Pauline Chevalier </li></ul> | - |
 | <ul><li>[x] Prashanth Ramadoss </li></ul> | - |
-| <ul><li>[ ] Vinayak Jagtap </li></ul> | - |
+| <ul><li>[x] Vinayak Jagtap </li></ul> | no meat no fish please |
 | <ul><li>[ ] Omar Samir Mohammed </li></ul> | - |
 | <ul><li>[ ] Mohammad Thabet </li></ul> | - |
 | <ul><li>[x] Katleen Blanchet </li></ul> | no meat nor fish please |
