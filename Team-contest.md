@@ -9,7 +9,7 @@ You will be working in **3 teams** that will compete to win the first prize for 
 ## Demo Requirements
 The project should include most of the topics that you have studied during your days @ the winter school.
 As a shared topic, we chose to have an interactive scenario where:
-1. The user shows two objects to the robot and asks him to indicate one (this can be done either by spoken command - Vadim will help - or simply via rpc).
+1. The user shows two objects to the robot and asks him to indicate one (this can be done either by spoken command - [Vadim](https://github.com/vtikha) will help - or simply via RPC).
 1. The robot classifies them and points to the correct object.
 1. In order to get the feedback from the user, the robot performs a high-five or low-five gesture. If the user taps correctly, the answer the robot gave was correct, otherwise the answer was incorrect. At this stage, the robot could manifest some behavior to simulate happiness or sadness. 
 
