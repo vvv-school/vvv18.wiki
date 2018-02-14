@@ -75,7 +75,7 @@ You will find below all the material used during the courses, organized day by d
 >- 🎖 [`assignment_computed-torque-simulink`](https://github.com/vvv-school/assignment_computed-torque-simulink)
 
 >### Evening talk
->- ✨ ["_Data Driven Robotics and Reinforcement Learning at DeepMind_"](../blob/master/material/evening-talks/francesco-nori.pdf) by [**Francesco Nori**](http://icub.org/winterschool/abstract-nori.html#abstract).
+>- ✨ "_Data Driven Robotics and Reinforcement Learning at DeepMind_" by [**Francesco Nori**](http://icub.org/winterschool/abstract-nori.html#abstract).
 
 ## `Day 6` - Sunday 11/02
 > Free Day 🆓🆒 ✨🍷🌅
