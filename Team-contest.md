@@ -52,5 +52,9 @@ We have made available a [**booking system**](Robot-booking) where teams can res
 In descending priority order:
 
 1. How **the 🤖 behaves** (e.g. efficiency, stability, robustness, number of behaviors) on the whole in response to teachers' inputs.
-1. How the repository is organized in terms of **code** and **documentation**.
+1. How **every module** of the architecture performs alone.
+  - Which **technology** did you use? Is it a brand new piece of software or did you learn how to re-use a pre-existing tool?
+  - What are the current **limits**? To which extent your module is supposed to work?
+1. Is there any **contingency plan** to handle unexpected failures and showcase at least single functionalities?
+1. How the repository is organized in terms of **code** and **documentation** and **Git workflow**.
 1. Possibly, teachers will [**review your team's code**](https://help.github.com/articles/about-pull-request-reviews).
