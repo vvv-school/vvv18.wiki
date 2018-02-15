@@ -110,7 +110,7 @@ You will find below all the material used during the courses, organized day by d
 - 👥 [**Team contest**](Team-contest) as final assignment on the 🤖
 
 >### Evening talk
->- ["_Bridging the Chasm - how to do your innovation more efficiently than I did_"](../blob/master/material/evening-talks/rich-walker.pdf) by [**Rich Walker**](http://icub.org/winterschool/abstract-walker.html#abstract).
+>- "_Bridging the Chasm - how to do your innovation more efficiently than I did_" by [**Rich Walker**](http://icub.org/winterschool/abstract-walker.html#abstract).
 
 ## `Day 10` - Thursday 15/02
 
