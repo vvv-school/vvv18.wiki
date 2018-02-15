@@ -56,5 +56,6 @@ In descending priority order:
     - Which **technology** did you use? Is it a brand new piece of software or did you learn how to re-use a pre-existing tool?
     - What are the current **limits**? To which extent your module is supposed to work?
 1. Is there any **contingency plan** to handle unexpected failures and showcase at least single functionalities?
+1. Quality of introductory **presentation**.
 1. How the repository is organized in terms of **code** and **documentation** and **Git workflow**.
 1. Possibly, teachers will [**review your team's code**](https://help.github.com/articles/about-pull-request-reviews).
