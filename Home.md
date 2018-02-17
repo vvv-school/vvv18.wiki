@@ -7,6 +7,7 @@
 - 📖 [**School material**](School-material)
 ### Team contest
 - 👥 [**Team contest**](Team-contest)
+- 🏆 [**Contest podium**](Contest-podium)
 ### Services
 - 🤖 [**Robot booking**](Robot-booking)
 - 🖥 [**Physical machine with Gazebo**](Physical-machine-with-Gazebo)
