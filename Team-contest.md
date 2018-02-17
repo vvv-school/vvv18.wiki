@@ -21,7 +21,7 @@ To implement this scenario you can recruit:
 - Create various behaviors for the correctness of results.
 
 ## Team Leaders
-- :wolf::bear::tiger: Three team leaders will be identified resorting to the [**final ranking**](../blob/master/final-gradebook.md). With more than three possible candidates, we will proceed with **drawing**.
+- :wolf::bear::tiger: Three team leaders will be identified resorting to the [**final ranking**](../blob/master/final-gradebook.md). With more than three possible candidates, we will proceed with [**drawing**](../blob/master/scripts/draw-team-leaders.py).
 - :point_right: The team leaders have to **choose the color :blue_book::green_book::orange_book: and the members 👥** of their team. The selection will take place according to the ranking and/or the drawing order, _one member per team at time_.
 - :sparkles: Team leaders are also _GitHub team maintainers_ with these [**permissions**](https://help.github.com/articles/giving-team-maintainer-permissions-to-an-organization-member).
 In particular, they will start the activities by [adding their members to the team](https://help.github.com/articles/adding-organization-members-to-a-team).
