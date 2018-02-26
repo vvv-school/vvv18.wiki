@@ -33,7 +33,7 @@ You will find below all the material used during the courses, organized day by d
 >- 🔨 [`tutorial_ros`](https://github.com/vvv-school/tutorial_ros)
 
 >### Evening talk
->- ✨ "_Sustainable Human-Centered Robots_" by [**Luis Sentis**](http://icub.org/winterschool/abstract-sentis.html#abstract).
+>- ✨ ["_Sustainable Human-Centered Robots_"](../blob/master/material/evening-talks/luis-sentis.pdf) by [**Luis Sentis**](http://icub.org/winterschool/abstract-sentis.html#abstract).
 
 ## `Day 3` - Thursday 08/02
 
