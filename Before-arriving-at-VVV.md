@@ -1,5 +1,5 @@
 ## Prepare your system
-Please, **bring your own laptop** 💻 and install the **Virtual Machine** we prepared for the course to let you get involved in the _hands-on_ sessions.
+Please, **bring your own laptop** 💻 and install the **Virtual Machine** we prepared for the course to get you involved in the _hands-on_ sessions.
 
 ### Download our Virtual Machine
 We have made available a **Ubuntu VM** 📀
