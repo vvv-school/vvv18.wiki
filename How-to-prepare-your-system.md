@@ -240,7 +240,7 @@ $ git clone https://github.com/robotology/gazebo-yarp-plugins.git
 $ git clone https://github.com/robotology-playground/icub-models.git
 $ git clone https://github.com/robotology-playground/icub-gazebo-wholebody.git
 $ git clone https://github.com/robotology/event-driven.git
-$ git clone https://www.github.com/BVLC/caffe.git
+$ git clone https://github.com/BVLC/caffe.git
 $ cd caffe
 $ git checkout b2982c7eef65a1b94db6f22fb8bb7caa986e6f29
 ```
