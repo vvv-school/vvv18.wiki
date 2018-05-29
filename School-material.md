@@ -71,7 +71,7 @@ You will find below all the material used during the courses, organized day by d
 >- 🔨 [`tutorial_impedance`](https://github.com/vvv-school/tutorial_impedance-control)
 >- 🎖 [`assignment_computed-torque`](https://github.com/vvv-school/assignment_computed-torque)
 >- 📖 [WB-Toolbox](https://gitpitch.com/diegoferigo/presentations/master?p=VVV18#/)
->- 🔨 [`tutorial_impedance-simulink`](https://github.com/vvv-school/tutorial_impedance-control)
+>- 🔨 [`tutorial_impedance-simulink`](https://github.com/vvv-school/tutorial_impedance-control-simulink)
 >- 🎖 [`assignment_computed-torque-simulink`](https://github.com/vvv-school/assignment_computed-torque-simulink)
 
 >### Evening talk
