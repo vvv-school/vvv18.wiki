@@ -108,7 +108,7 @@ In view of attending the school, there might be still some time you want to expl
 - [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources).
 - [CMake](https://cgold.readthedocs.io/en/latest/overview.html).
 - [Yarp](http://www.yarp.it/tutorials.html).
-- [iCub](http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html).
+- [iCub](http://www.icub.org/doc/icub-main/icub_tutorials.html).
 
 #### A.O.B.
 - How to trim (survive) [GitHub notifications](https://help.github.com/articles/managing-notifications) 🔔. Disabling them all is not an option 😏. In short, you can subscribe/unsubscribe to conversations in multiple ways, the most relevant being [per **repository**](https://help.github.com/articles/unwatching-repositories) or [per **issue**](https://help.github.com/articles/unsubscribing-from-conversations).
