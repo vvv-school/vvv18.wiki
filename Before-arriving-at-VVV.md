@@ -106,6 +106,7 @@ In view of attending the school, there might be still some time you want to expl
 - [The complete guide to Git](https://git-scm.com/doc).
 - [Hello World in GitHub](https://guides.github.com/activities/hello-world).
 - [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources).
+- [GitHub Learning Lab](https://lab.github.com).
 - [CMake](https://cgold.readthedocs.io/en/latest/overview.html).
 - [Yarp](http://www.yarp.it/tutorials.html).
 - [iCub](http://www.icub.org/doc/icub-main/icub_tutorials.html).
