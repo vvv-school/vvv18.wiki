@@ -83,6 +83,7 @@ Proceed with a more complete demo:
 ```sh
 $ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
 $ cd tutorial_cartesian-interface/smoke-test
+$ git checkout vvv18
 $ ./test.sh
 ```
 getting the outcome below :tada:
