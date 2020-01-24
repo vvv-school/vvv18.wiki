@@ -87,7 +87,7 @@ $ ./test.sh
 ```
 getting the outcome below :tada:
 
-![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
+![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/assets/output.gif)
 
 ## Problems?
 🤔 Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/vvv-school/vvv18/issues/1).
