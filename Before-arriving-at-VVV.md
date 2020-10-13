@@ -98,6 +98,8 @@ In view of attending the school, there might be still some time you want to expl
 - [Ubuntu: A beginner's Guide](http://www.makeuseof.com/tag/ubuntu-an-absolute-beginners-guide).
 - [Ubuntu: Master the command line](http://ryanstutorials.net/linuxtutorial/commandline.php).
 - [Tutorial on C++](http://www.cplusplus.com/doc/tutorial).
+- [Free Interactive C++](https://www.learn-cpp.org).
+- [The C++ Build Process Explained](https://github.com/green7ea/cpp-compilation).
 - [Guidelines to maintain better code](https://bettercodehub.com).
 - [Learning Git](http://learngitbranching.js.org).
 - [Try Git](https://try.github.io/levels/1/challenges/1).
@@ -108,6 +110,7 @@ In view of attending the school, there might be still some time you want to expl
 - [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources).
 - [GitHub Learning Lab](https://lab.github.com).
 - [CMake](https://cgold.readthedocs.io/en/latest/overview.html).
+- [Hello-world example using CMake](https://coderefinery.github.io/cmake/03-hello-world-cmake).
 - [Yarp](http://www.yarp.it/tutorials.html).
 - [iCub](http://www.icub.org/doc/icub-main/icub_tutorials.html).
 
