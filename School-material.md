@@ -1,8 +1,8 @@
 You will find below all the material used during the courses, organized day by day.
 
-## `Day 1` - Tuesday 06/02
+## `Day 1` - Monday 05/17
 
->### [Welcome](../blob/master/material/vvv18-welcome.pdf)
+>### [Introduction to Data Science](../blob/master/material/vvv18-welcome.pdf)
 
 >### Git Basics
 > Teachers: **U. Pattacini**
