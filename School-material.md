@@ -1,6 +1,6 @@
 You will find below all the material used during the courses, organized day by day.
 
-## `Day 1` - Tuesady 06/02
+## `Day 1` - Tuesday 06/02
 
 >### [Welcome](../blob/master/material/vvv18-welcome.pdf)
 
